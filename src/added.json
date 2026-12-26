@@ -697,6 +697,26 @@
    "pic": "suitcase-carry",
    "similar": true,
    "pattern": "side_carry"
+  },
+  {
+   "id": "hip-bridged-bench-landmine-rotation",
+   "name": "Hip-bridged bench landmine rotation",
+   "pic": null,
+   "pattern": "bridge_rotation"
+  },
+  {
+   "id": "landmine-sit-up",
+   "name": "Landmine sit-up",
+   "pic": "sit-ups",
+   "similar": true,
+   "pattern": "situp"
+  },
+  {
+   "id": "leg-raise-holding-barbell-overhead",
+   "name": "Leg raise holding barbell overhead",
+   "pic": "lying-leg-raise",
+   "similar": true,
+   "pattern": "leg_raise"
   }
  ],
  "moves": [
@@ -3106,6 +3126,10 @@
    {
     "url": "https://www.instagram.com/reel/DeJ9znosOPr/",
     "by": "avaaxe"
+   },
+   {
+    "url": "https://www.instagram.com/p/DhRLsBWmTXj/?img_index=5",
+    "by": "protein.papi_"
    }
   ],
   "supported-squat-with-hip-internal-rotation": [
@@ -3403,9 +3427,26 @@
   ],
   "landmine-rotation": [
    {
-    "url": "https://www.instagram.com/p/DhYcKlgmfxV/",
-    "by": "protein.papi_",
-    "mention": true
+    "url": "https://www.instagram.com/p/DhRLsBWmTXj/?img_index=1",
+    "by": "protein.papi_"
+   }
+  ],
+  "hip-bridged-bench-landmine-rotation": [
+   {
+    "url": "https://www.instagram.com/p/DhRLsBWmTXj/?img_index=2",
+    "by": "protein.papi_"
+   }
+  ],
+  "landmine-sit-up": [
+   {
+    "url": "https://www.instagram.com/p/DhRLsBWmTXj/?img_index=3",
+    "by": "protein.papi_"
+   }
+  ],
+  "leg-raise-holding-barbell-overhead": [
+   {
+    "url": "https://www.instagram.com/p/DhRLsBWmTXj/?img_index=4",
+    "by": "protein.papi_"
    }
   ],
   "bicep-curl": [
@@ -3768,6 +3809,12 @@
    {
     "url": "https://www.instagram.com/reel/DeJ9znosOPr/",
     "by": "avaaxe"
+   }
+  ],
+  "t-bar-row": [
+   {
+    "url": "https://www.instagram.com/p/DhRLsBWmTXj/?img_index=6",
+    "by": "protein.papi_"
    }
   ]
  }

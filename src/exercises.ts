@@ -124,6 +124,7 @@ const P = {
   core_control: { home: 'core', kind: 'small', credit: { deep_core: 1, abs_upper: 0.5, abs_lower: 0.5 }, cue: 'Move slowly and keep your hips and lower back still.', ids: '' },
   side_control: { home: 'core', kind: 'small', credit: { obliques: 1, deep_core: 1 }, cue: 'Keep your hips level and do both sides.', ids: '' },
   chop: { home: 'core', kind: 'small', credit: { obliques: 1, deep_core: 0.5, abs_upper: 0.5 }, cue: 'Turn through your upper back and hips, not your lower back.', ids: '' },
+  bridge_rotation: { home: 'core', kind: 'small', credit: { obliques: 1, glute_max: 0.5, deep_core: 0.5 }, cue: 'Keep your hips lifted and level while your arms move the bar side to side.', ids: '' },
   back_rotation: { home: 'core', kind: 'small', credit: { obliques: 1, lower_back: 0.5, deep_core: 0.5 }, cue: 'Turn slowly with a light weight and keep your hips still. Do both sides.', ids: '' },
   situp: { home: 'core', kind: 'small', credit: { abs_upper: 1, abs_lower: 0.5, hip_flexors: 0.5 }, cue: 'Curl up smoothly and lower under control.', ids: '' },
   leg_over: { home: 'core', kind: 'small', credit: { obliques: 1, abs_lower: 0.5, hip_flexors: 0.5 }, cue: 'Lower your legs only as far as your back stays flat.', ids: '' },

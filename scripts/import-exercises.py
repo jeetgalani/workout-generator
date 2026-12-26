@@ -13,9 +13,10 @@ def read(f): return csv.DictReader((root / 'data' / f).open(encoding='utf-8-sig'
 # Every list becomes name -> links, creators, and whether the link only mentions the exercise.
 first = {r['workout_name']: {'urls': r['source_urls'].split('; '), 'by': r['creator_usernames'].split('; '), 'mention': False} for r in read('instagram-exercises.csv')}
 second = {r['exercise_name']: {'urls': [r['screenshot_url']], 'by': [r['creator'].lstrip('@')], 'mention': 'caption example' in r['exercise_name']} for r in read('protein-papi-core.csv')}
-LISTS = [(first, 'instagram-mapping.txt'), (second, 'protein-papi-core-mapping.txt')]
-rows = {**first, **second}
-assert len(rows) == len(first) + len(second), 'the same name is in two lists'
+third = {r['exercise_name']: {'urls': r['screenshot_urls'].split('; '), 'by': r['creators'].split('; '), 'mention': False} for r in read('protein-papi-landmine.csv')}
+LISTS = [(first, 'instagram-mapping.txt'), (second, 'protein-papi-core-mapping.txt'), (third, 'protein-papi-landmine-mapping.txt')]
+rows = {**first, **second, **third}
+assert len(rows) == sum(len(l) for l, _ in LISTS), 'the same name is in two lists'
 TIDY = {'DB': 'dumbbell', 'KB': 'kettlebell', 'BB': 'barbell', 'RDL': 'RDL', 'RDLs': 'RDLs', 'ROM': 'ROM', 'T-Spine': 'T-spine', 'Copenhagen': 'Copenhagen', 'Petersons': 'Petersons', 'Peterson': 'Peterson', 'Swiss': 'Swiss', 'Norwegian': 'Norwegian', 'Romanian': 'Romanian', 'Spiderman': 'Spiderman', 'McGregors': 'McGregors', 'Cossack': 'Cossack', "World's": 'World’s', "Child's": 'Child’s'}
 def name(n):
     words = [TIDY.get(w, w.lower()) for w in n.split()]
@@ -61,6 +62,9 @@ for n, id_ in where.items():
         # Creators are listed once each, so only name one when it's certain.
         who = by[k] if len(by) == len(urls) else by[0] if len(by) == 1 else ''
         if all(r['url'] != u for r in reels.setdefault(id_, [])): reels[id_].append({'url': u, 'by': who, **({'mention': True} if mention else {})})
+# Once there's a real demonstration, drop links that only mention the exercise.
+for k, v in reels.items():
+    if any('mention' not in r for r in v): reels[k] = [r for r in v if 'mention' not in r]
 (root / 'src/added.json').write_text(json.dumps({'exercises': exercises, 'moves': moves, 'reels': reels}, indent=1, ensure_ascii=False) + '\n')
 pics = sorted(set(base) | {x['pic'] for x in exercises + moves if x['pic']})
 out = root / 'public/exercises'; out.mkdir(parents=True, exist_ok=True)

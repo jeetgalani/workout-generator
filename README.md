@@ -45,7 +45,7 @@ The credits, targets and rep ranges are design choices informed by ACSM's 2026 g
 
 ## Exercises from Instagram
 
-`data/instagram-exercises.csv` and `data/protein-papi-core.csv` are the original lists. The matching `-mapping.txt` files say where each row went; the codes are explained in `instagram-mapping.txt`. After changing either one, or the ids in `src/exercises.ts`, run:
+The `.csv` files in `data` are the original lists. The matching `-mapping.txt` files say where each row went; the codes are explained in `instagram-mapping.txt`. After changing either one, or the ids in `src/exercises.ts`, run:
 
 ```sh
 python3 scripts/import-exercises.py <path to a clone of RepDB's exercise-dataset>

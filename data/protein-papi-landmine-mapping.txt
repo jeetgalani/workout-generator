@@ -1,0 +1,10 @@
+# CSV name | where it goes | picture | name shown on the site
+# Codes are explained in instagram-mapping.txt.
+Standing Landmine Rotation|= landmine-rotation
+Hip-Bridged Bench Landmine Rotation|+ bridge_rotation||Hip-bridged bench landmine rotation
+Landmine Sit-Up|+ situp|~sit-ups|Landmine sit-up
+Supine Leg Raise Holding Barbell Overhead|+ leg_raise|~lying-leg-raise|Leg raise holding barbell overhead
+# The same movement as the knee drives already used as a warm-up.
+Standing Single-Leg Knee Raise|= standing-knee-drives
+# Its alias is "Landmine Row", which is a T-bar row.
+Bent-Over Barbell Row (anti-rotation)|= t-bar-row
