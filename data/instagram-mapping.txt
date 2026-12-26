@@ -1,0 +1,301 @@
+# CSV name | where it goes | picture
+# = id            already in the list (or the same movement as another row)
+# + pattern       added to a strength pattern in src/exercises.ts
+# ! pattern       added, but only offered as a swap because it's advanced or skill-based
+# warm / hold     warm-up move (reps / 30-second hold), then the muscles it prepares
+# cool            stretch for after the workout, then the muscles it stretches
+# cardio          jumps, drills and cardio: listed, never put in a workout automatically
+# picture: a RepDB id. ~id means the picture shows a similar version. Blank means reel only.
+Band-Assisted Dips|+ dip_tri|~assisted-dips
+Bicep Curl|= bicep-curl
+DB Hammer Curl|= hammer-curl
+DB Skull-Crusher|= db-skull-crusher
+Dips|= dips
+Dumbbell Pronation and Supination|! forearm_rotation|
+EZ Bar Bicep Curl|= ez-bar-curl
+Hammer Curl|= hammer-curl
+Incline Curl|= incline-db-curl
+Lean Back with Finger Support on Bar|! grip_hold|
+Pike Press Hold on Fingers|! grip_hold|
+Pike Press on Fingers|! grip_hold|
+Side-to-Side Swings with Hands off Bar|! grip_hold|
+Supinated Fist Plank on Box|! wrist_plank|
+Supinated Plank on Box|! wrist_plank|
+Tricep Extension|= dumbbell-tricep-extension
+Weighted Dips|! dip_tri|weighted-dips
+Back Extension|= back-extension
+Back Extension Isometrics|+ back_hold|hyperextension-hold-bench
+Barbell Row|= barbell-row
+Chest Supported Row|= chest-supported-db-row
+Child Pose|cool lats lower_back|childs-pose
+Child Pose Reach|cool lats|
+Child Pose Reach Throughs|warm lats upper_back|~thread-the-needle-flow
+Close Grip Cable Row|= seated-cable-row
+Inverted Row|+ row_upper|inverted-row
+Lat Pulldown|= lat-pulldown
+Lat Pulldown Wide Grip|= lat-pulldown
+Prone Cobra Hold|+ back_hold|
+Pull Ups|= pull-up
+Rope Climbers|! pulldown|rope-climb
+Seated Cable Row|= seated-cable-row
+Straight Arm Pulldown|= straight-arm-pulldown
+Bench Press|= bench-press
+DB Bench Press|= db-bench-press
+Deficit Pushup|+ pushup|deficit-push-ups
+Incline Bench Press|= incline-bench-press
+Incline DB Press|= incline-db-press
+Plyo Push Ups|! pushup|plyo-push-up
+Press-Ups|+ pushup|push-up
+Standing Cable Fly|= cable-fly
+Athletic Twists|warm obliques lower_back|
+Aura Farmers|warm obliques|
+Band Suitcase Carry|+ side_carry|~suitcase-carry
+Banded Dead Bug|+ core_control|~dead-bug
+Bear Plank Pass Through|+ core_control|~bear-plank-hold
+Bicycles|= bicycle-crunch
+Cobra Stretch|cool abs_upper abs_lower|cobra-stretch
+Cocoons|+ situp|cocoons
+Half-Kneeling Dumbbell Lifts|+ chop|
+Hanging Knee Raise|= hanging-knee-raise
+High Plank + Band Pull|+ side_control|
+Hip Lift|+ reverse_crunch|
+Isometric Hold|+ plank|
+KB Drags|+ core_control|
+Landmine Kneeling Rotations|+ chop|
+Leg Lift Overs|+ leg_over|
+Leg Raise|= lying-leg-raise
+Leg Raises with Lift|+ leg_raise|~lying-leg-raise
+Overhead March|+ side_control|
+Plank|= plank
+Plate Circles|+ chop|
+Pull-Throughs|+ core_control|
+Regular Plank + Pull|+ side_control|
+Russian Twists|= russian-twist
+Shoulder Taps|+ core_control|
+Side Bends|warm obliques|~standing-side-bend-flow
+Side Planks with Hip Lifts|+ side_control|~side-plank
+Sit Ups|+ situp|sit-ups
+Squat & Twist|+ chop|
+Suitcase Off-Set Deadlifts|+ offset_deadlift|
+Suitcases|+ situp|
+Swiss Ball Crunch|+ crunch|
+V-Ups|+ situp|v-ups
+Weighted Dead Bugs|+ core_control|~dead-bug
+Weighted Hollow Holds|+ plank|~hollow-body-hold
+Windmill|+ side_bend|dumbbell-windmill
+Wood Choppers|+ chop|
+Barbell Uppercuts|+ press_landmine|
+Front Squat to Push Press|+ thruster|thruster
+Kettlebell Clean|+ hip_power|
+Landmine Rotational Clean to Press|+ press_landmine|
+Landmine Thrusters|+ thruster|
+Norwegian 4x4|cardio quads|
+Squat Shoulder Press|+ thruster|
+90/90 with Hip Thrust|warm glute_max hip_flexors|
+Active Pigeon off Bench|warm glute_max glute_med|~bench-figure-4-glute-stretch
+BB Hip Thrust|= hip-thrust
+Bulgarian Split Squat Variation|= bulgarian-split-squat
+Curtsy Step Downs|+ curtsy|
+Elevated Pigeon Stretch|cool glute_max glute_med|bench-figure-4-glute-stretch
+Knee Crossover Stretch|cool glute_med glute_max|~supine-spinal-twist
+Knee Holds|cool glute_max lower_back|knee-to-chest-stretch
+Landmine Curtsy Lunge with Knee Drive|+ curtsy|
+Pigeon on Floor|= pigeon-stretch
+Pigeon Stretch|cool glute_max glute_med|pigeon-stretch
+Reverse Hypers|+ reverse_hyper|
+90/90 Hip Shift with Internal Rotation Lift Off|warm glute_med adductors|~90-90-switch
+Band-Resisted Standing Hip Extension to Flexion|+ hip_flexion|
+Deep Squat + Knee Drop|warm adductors glute_med|
+Elevated Plank Banded Hip Flexor Marches|+ hip_flexion|
+Goblet Squat Prying|warm adductors quads|~garland-pose
+Hip Flexor Sit Ups|+ hip_flexion|
+KB Hip Abductions|+ hip_abduction|~standing-hip-abduction
+Kneeling Lunge Fold|cool hip_flexors hams|~low-lunge-to-half-split
+Lateral Heel Tap to Weighted Hip Flexor March|+ hip_flexion|
+Loaded Airplanes|! hip_abduction|
+Lunge Reaches|warm hip_flexors quads|
+Spiderman Rocks|warm hip_flexors adductors|~lizard-stretch
+Squat Prying|warm adductors quads|~garland-pose
+Supine Eccentric Hip Flexion|+ hip_flexion|
+Agility Ladder Drills|cardio gastroc|
+Alternate DB Squats|+ squat_light|~db-squat
+Ankle Dorsiflexion|+ shin_raise|
+Ankle Eversion|warm soleus tibialis|
+Ankle Inversion|warm soleus tibialis|
+Ankle Plantarflexion|warm gastroc soleus|
+Ankle Stabilisation|hold tibialis soleus|
+Backward Sled Walks|+ sled|
+Barbell RDL|= romanian-deadlift
+Box Jumps|cardio quads glute_max|box-jump
+Broad Jumps|cardio glute_max quads|
+Calf Stretch|cool gastroc soleus|standing-calf-stretch
+Copenhagen Dips|! copenhagen|copenhagen-plank-raises
+Cossack Squat + Knee Rotation|warm adductors quads|~cossack-squat
+Deadlift|= deadlift
+Downward Facing Dog|cool gastroc hams|downward-dog
+Drop Landing (Learn to Land)|cardio quads|
+Dumbbell Split Squat|= dumbbell-split-squat
+Foot on Box Ankle Mobilization|warm soleus gastroc|~bench-ankle-stretch
+Full ROM Cyclist Squats|+ squat_light|~heel-elevated-squat
+Goblet Lateral Lunges|+ lateral_lunge|~side-lunge
+Inclined Goblet Squat|+ squat_light|~db-goblet-squat
+Isometric Lunge Holds|+ lunge_hold|isometric-split-squat
+Jump Rope|cardio gastroc|jump-rope
+Kettlebell Swing|+ hip_power|kettlebell-swing
+Kneeling Couch Stretch|cool quads hip_flexors|bench-couch-stretch
+Landmine Single-Leg RDL with Row|+ single_leg_hinge|
+Leg Press|= leg-press
+Legs Up the Wall (Breathe and Relax)|cool hams|legs-up-the-wall
+Lying Leg Curl|= leg-curl
+Max Vertical Jumps|cardio quads|~jump-squat
+Monk Squats|warm quads adductors|
+Peterson Step Downs|+ step_down|
+Quad Spiderman Rocks|warm quads hip_flexors|
+RDL|= romanian-deadlift
+Rhythmic Loaded Deep Squats|+ squat_light|
+Rhythmic Step Downs|+ step_down|
+Safety-Bar Squats|+ squat|~squat
+Seated Leg Extensions|= leg-extension
+Short Copenhagen|+ copenhagen|~bent-knee-copenhagen-raises
+Side-Lying Adductor Raise|= side-lying-hip-adduction
+Single-Leg Bounce|cardio gastroc|
+Single-Leg Calf Raises|+ calf_standing|single-leg-calf-raise
+Single-Leg Dumbbell Romanian Deadlift|+ single_leg_hinge|single-leg-romanian-deadlift
+Single-Leg RDLs|= single-leg-romanian-deadlift
+Sled Push|+ sled|sled-push
+Smith Back Squats|= smith-machine-squat
+Split Squats|= dumbbell-split-squat
+Squats|= squat
+Straight Leg Lunge|cool hams|~pyramid-pose
+Swinging Lunges|+ lunge|
+Swinging Squats|+ squat_light|
+Tibialis Raises|+ shin_raise|
+Tippy-Toe Anchor Squat|+ squat_light|
+Toe Touch / Front Fold|cool hams lower_back|standing-forward-fold
+Trap Bar Deadlifts|= hex-bar-deadlift
+Walking Lunges|+ lunge|walking-lunge
+Wall Tibialis Raises|+ shin_raise|
+Arm Circles|warm delt_side delt_front delt_rear chest_mid chest_upper|
+Barbell Push Outs|+ press_landmine|
+Bent-Over Dumbbell Reverse Fly|= dumbbell-reverse-fly
+Cable Lateral Raise|= cable-lateral-raise
+DB Shoulder Press|= dumbbell-shoulder-press
+Dumbbell Lateral Raises|= lateral-raise
+Face Pulls|= face-pull
+Halos|warm delt_front delt_side delt_rear traps rotator|kettlebell-halo
+McGregors|warm delt_side delt_front chest_mid|
+Military Press|= ohp
+Overhead Press|= ohp
+Pike Push-Ups (Feet Elevated)|! press_overhead|~pike-push-ups
+Plate Raises|+ front_raise|
+Pseudo Planche Push-Ups|! press_landmine|pseudo-planche-push-ups
+Reverse Pec Deck Machine|= machine-reverse-fly
+Seated Arnold Dumbbell Press|= arnold-press
+Standing Barbell Military Press|= ohp
+Upright Row (Wide Grip)|+ upright_wide|~upright-row
+Back Crackers|warm obliques lower_back|
+90/90 Hip Shift|= 90-90-switch
+Seated Leg Lifts|+ hip_flexion|
+Calf Raises|= standing-calf-raise
+Cossack Squat|+ lateral_lunge|cossack-squat
+Lateral Squat|warm adductors quads|~side-lunge
+Pogo Jumps|cardio gastroc|
+Body Waves|warm lower_back abs_upper|
+Needle Threads|warm upper_back delt_rear lats|thread-the-needle-flow
+Puppy Pose|cool lats delt_front chest_upper|puppy-pose
+Runners Stretch + Lat Stretch|cool hip_flexors lats|
+Swimmers|warm lower_back upper_back delt_rear|
+Alt Toe Taps|warm abs_lower hams|
+Cobra|= cobra-stretch
+Cobra Poses|= cobra-stretch
+Half-Kneeling Windmill|warm obliques adductors|
+Hip Dips|+ side_control|
+Inchworm Crawl Outs|warm abs_upper hams delt_front chest_mid|inchworm
+Standing Windmill|warm obliques hams|
+Trunk Twists|warm obliques|~torso-twists
+Windshield Wipers|+ leg_over|supine-windshield-wipers
+90/90 Folds|cool glute_max glute_med|90-90-hold
+Figure 4|cool glute_max glute_med|~bench-figure-4-glute-stretch
+Hip Thrust with Tricep Press|+ bridge|
+Lateral Step-Ups|+ curtsy|
+Pigeon Pose|= pigeon-stretch
+Single Leg Glute Bridge|+ bridge|single-leg-glute-bridge
+Single-Leg Balance|hold glute_med|supported-single-leg-stand
+Single-Leg Balance (Foot on Stool)|hold glute_med|
+Tabletop Knee Lifts|warm glute_max glute_med|~glute-kickback
+90/90 Hip Mobility|= 90-90-switch
+90/90 Hip Switch|= 90-90-switch
+90/90 Switches|warm glute_med glute_max adductors|90-90-switch
+90/90s|= 90-90-switch
+Deep Squat Hold|hold adductors quads soleus|deep-squat-hold
+Deep Squat Knee Drives|warm adductors glute_med|
+Deficit Hip Flexor Mobility|warm hip_flexors|~half-kneeling-hip-flexor-rock
+Hip 90/90s|= 90-90-switch
+Hip Flexor Extension|warm hip_flexors|
+Hip Flexor Mobility|warm hip_flexors quads|half-kneeling-hip-flexor-rock
+Hip Flexor Stretch|= kneeling-hip-flexor-stretch
+Kneeling 90/90 Hip Rotations|warm glute_med adductors|
+Kneeling Hip Flexor Stretch|cool hip_flexors quads|kneeling-hip-flexor-stretch
+Kneeling Leg Swings|warm glute_med adductors|
+Kneeling Lunge Thrusts|warm hip_flexors glute_max|~half-kneeling-hip-flexor-rock
+Loaded Squat with Hip Internal Rotation|warm glute_med adductors|
+Low Lunge Flow|warm hip_flexors hams|~downward-dog-to-low-lunge
+Lunge to Half Split|warm hams hip_flexors|low-lunge-to-half-split
+Seated Active Leg Raise|= seated-leg-lifts
+Seated Single-Leg Lifts|= seated-leg-lifts
+Shin Box|= 90-90-switch
+Single-Leg Balance with Knee Drive|warm glute_med hip_flexors|
+Spiderman Lunge|warm hip_flexors adductors hams|~lizard-stretch
+Spiderman Lunge off Box|warm hip_flexors adductors|
+Squat Holds|= deep-squat-hold
+Standing Knee Drives|warm hip_flexors|~high-knees
+Supported Squat with Hip Internal Rotation|warm glute_med adductors|
+World's Greatest Stretch|warm hip_flexors hams upper_back obliques|worlds-greatest-stretch
+Adductor Leg Lifts / Copenhagen Plank|! copenhagen|copenhagen-plank
+Adductor Rocks|warm adductors|
+Ankle Dorsiflexion – Plantar Flexion|warm soleus gastroc tibialis|
+Backward Walking|cardio quads|
+Banded Ankle Dorsiflexion|= ankle-dorsiflexion
+Banded Ankle Mobility|warm soleus gastroc|~banded-ankle-stretch
+Box Step-Up|+ step_down|step-ups
+Bulgarian Split Squats|= bulgarian-split-squat
+Butterfly|cool adductors|butterfly-stretch
+Couch Stretch|= bench-couch-stretch
+Deep Squats|warm quads glute_max adductors|bodyweight-squat
+Elephant Walks|warm hams gastroc|
+Foot on Box Ankle Mobs|= foot-on-box-ankle-mobilization
+Forward Fold|= standing-forward-fold
+Hamstring Extensions|warm hams|
+Hamstring Stretch|cool hams|wall-hamstring-stretch
+Head to Knee|cool hams|head-to-knee-pose
+Kneeling Ankle Mobs|warm soleus tibialis|
+Kneeling Quad Stretch|cool quads|
+Kneeling Toe Stretch|cool soleus|
+Lacrosse Ball Foot Roll|warm soleus|
+Open Half-Kneel Adductor Mobs|warm adductors|
+Pancake Fold|cool adductors hams|seated-straddle-stretch
+Pistol Squat to Stool|! step_down|single-leg-box-squat
+Quad Stretch|cool quads|standing-quad-stretch
+Seated Hamstring Stretch|cool hams|seated-forward-fold
+Side-to-Side Squat|warm adductors quads|~cossack-squat
+Split Stance Adductor Mobility|warm adductors|
+Standing Calf Raise|= standing-calf-raise
+Standing Hamstring Stretch (Foot on Stool)|cool hams|bench-hamstring-stretch
+Standing Lateral Lunges|+ lateral_lunge|side-lunge
+Strides|cardio hams|
+Suspension Trainer Lean Back|warm quads|
+Tabletop Groin Rocks|warm adductors|
+Tibia Raises|= tibialis-raises
+Toe Curls|warm soleus|
+Weighted Kneeling Lunges|+ lunge|
+Crab Reaches|warm delt_rear delt_front chest_mid tri_long|
+Shoulder Dislocations|warm delt_front delt_rear chest_mid chest_upper rotator|
+Body Twists|warm obliques lower_back|torso-twists
+Cat Cow|warm lower_back upper_back lats|cat-cow
+Child's Pose to Cobra|warm lower_back lats abs_upper|
+Cobra with Twists|warm obliques abs_upper lower_back|
+Heel Sit T-Spine Rotations|warm upper_back obliques delt_rear|
+Low Box Seated T-Spine Rotations|warm upper_back obliques|
+Scorpions|warm obliques chest_mid hip_flexors|
+Seated Spinal Twist|cool obliques lower_back|seated-spinal-twist
+Thoracic Rotations|warm upper_back obliques lats|

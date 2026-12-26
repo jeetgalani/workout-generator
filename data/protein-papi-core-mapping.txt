@@ -1,0 +1,21 @@
+# CSV name | where it goes | picture | name shown on the site
+# Codes are explained in instagram-mapping.txt.
+Incline Bench Spinal Flexion (medicine ball)|+ crunch|~decline-crunch|Incline bench medicine ball crunch
+Hyperextension Bench Spinal Rotation (dumbbell)|+ back_rotation||Hyperextension bench dumbbell rotation
+Kneeling Dumbbell Lateral Flexion (side bend)|+ side_bend|~dumbbell-side-bend|Kneeling dumbbell side bend
+Weighted Back Extension (hyperextension bench)|+ back_extension|~back-extension|Weighted back extension
+Barbell Row (anti-movement / resisting force)|= barbell-row
+Trap Bar Deadlift (compound)|= hex-bar-deadlift
+Single-Leg Romanian Deadlift (unilateral)|= single-leg-romanian-deadlift
+Weighted Sit-Up (caption example)|+ situp|~sit-ups|Weighted sit-up
+Cable Crunch (caption example)|= cable-crunch
+Cable Rotation (caption example)|+ chop||Cable rotation
+Landmine Rotation (caption example)|+ chop||Landmine rotation
+Weighted Side Bend (caption example)|= dumbbell-side-bend
+Ab Wheel Rollout (caption example)|= ab-wheel-rollout
+Pallof Press (caption example)|= cable-pallof-press
+Suitcase Carry (caption example)|+ side_carry|suitcase-carry|Suitcase carry
+Squat (caption example)|= squat
+Deadlift (caption example)|= deadlift
+Lunge (caption example)|= db-lunge
+Offset-Loaded Carry / Press (caption example)|+ side_carry|~suitcase-carry|Offset-loaded carry

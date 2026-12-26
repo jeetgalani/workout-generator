@@ -1,0 +1,3774 @@
+{
+ "exercises": [
+  {
+   "id": "band-assisted-dips",
+   "name": "Band-assisted dips",
+   "pic": "assisted-dips",
+   "similar": true,
+   "pattern": "dip_tri"
+  },
+  {
+   "id": "dumbbell-pronation-and-supination",
+   "name": "Dumbbell pronation and supination",
+   "pic": null,
+   "pattern": "forearm_rotation",
+   "manual": true
+  },
+  {
+   "id": "lean-back-with-finger-support-on-bar",
+   "name": "Lean back with finger support on bar",
+   "pic": null,
+   "pattern": "grip_hold",
+   "manual": true
+  },
+  {
+   "id": "pike-press-hold-on-fingers",
+   "name": "Pike press hold on fingers",
+   "pic": null,
+   "pattern": "grip_hold",
+   "manual": true
+  },
+  {
+   "id": "pike-press-on-fingers",
+   "name": "Pike press on fingers",
+   "pic": null,
+   "pattern": "grip_hold",
+   "manual": true
+  },
+  {
+   "id": "side-to-side-swings-with-hands-off-bar",
+   "name": "Side-to-side swings with hands off bar",
+   "pic": null,
+   "pattern": "grip_hold",
+   "manual": true
+  },
+  {
+   "id": "supinated-fist-plank-on-box",
+   "name": "Supinated fist plank on box",
+   "pic": null,
+   "pattern": "wrist_plank",
+   "manual": true
+  },
+  {
+   "id": "supinated-plank-on-box",
+   "name": "Supinated plank on box",
+   "pic": null,
+   "pattern": "wrist_plank",
+   "manual": true
+  },
+  {
+   "id": "weighted-dips",
+   "name": "Weighted dips",
+   "pic": "weighted-dips",
+   "pattern": "dip_tri",
+   "manual": true
+  },
+  {
+   "id": "hyperextension-hold-bench",
+   "name": "Back extension isometrics",
+   "pic": "hyperextension-hold-bench",
+   "pattern": "back_hold"
+  },
+  {
+   "id": "inverted-row",
+   "name": "Inverted row",
+   "pic": "inverted-row",
+   "pattern": "row_upper"
+  },
+  {
+   "id": "prone-cobra-hold",
+   "name": "Prone cobra hold",
+   "pic": null,
+   "pattern": "back_hold"
+  },
+  {
+   "id": "rope-climb",
+   "name": "Rope climbers",
+   "pic": "rope-climb",
+   "pattern": "pulldown",
+   "manual": true
+  },
+  {
+   "id": "deficit-push-ups",
+   "name": "Deficit pushup",
+   "pic": "deficit-push-ups",
+   "pattern": "pushup"
+  },
+  {
+   "id": "plyo-push-up",
+   "name": "Plyo push ups",
+   "pic": "plyo-push-up",
+   "pattern": "pushup",
+   "manual": true
+  },
+  {
+   "id": "push-up",
+   "name": "Press-ups",
+   "pic": "push-up",
+   "pattern": "pushup"
+  },
+  {
+   "id": "band-suitcase-carry",
+   "name": "Band suitcase carry",
+   "pic": "suitcase-carry",
+   "similar": true,
+   "pattern": "side_carry"
+  },
+  {
+   "id": "banded-dead-bug",
+   "name": "Banded dead bug",
+   "pic": "dead-bug",
+   "similar": true,
+   "pattern": "core_control"
+  },
+  {
+   "id": "bear-plank-pass-through",
+   "name": "Bear plank pass through",
+   "pic": "bear-plank-hold",
+   "similar": true,
+   "pattern": "core_control"
+  },
+  {
+   "id": "cocoons",
+   "name": "Cocoons",
+   "pic": "cocoons",
+   "pattern": "situp"
+  },
+  {
+   "id": "half-kneeling-dumbbell-lifts",
+   "name": "Half-kneeling dumbbell lifts",
+   "pic": null,
+   "pattern": "chop"
+  },
+  {
+   "id": "high-plank-band-pull",
+   "name": "High plank + band pull",
+   "pic": null,
+   "pattern": "side_control"
+  },
+  {
+   "id": "hip-lift",
+   "name": "Hip lift",
+   "pic": null,
+   "pattern": "reverse_crunch"
+  },
+  {
+   "id": "isometric-hold",
+   "name": "Isometric hold",
+   "pic": null,
+   "pattern": "plank"
+  },
+  {
+   "id": "kb-drags",
+   "name": "Kettlebell drags",
+   "pic": null,
+   "pattern": "core_control"
+  },
+  {
+   "id": "landmine-kneeling-rotations",
+   "name": "Landmine kneeling rotations",
+   "pic": null,
+   "pattern": "chop"
+  },
+  {
+   "id": "leg-lift-overs",
+   "name": "Leg lift overs",
+   "pic": null,
+   "pattern": "leg_over"
+  },
+  {
+   "id": "leg-raises-with-lift",
+   "name": "Leg raises with lift",
+   "pic": "lying-leg-raise",
+   "similar": true,
+   "pattern": "leg_raise"
+  },
+  {
+   "id": "overhead-march",
+   "name": "Overhead march",
+   "pic": null,
+   "pattern": "side_control"
+  },
+  {
+   "id": "plate-circles",
+   "name": "Plate circles",
+   "pic": null,
+   "pattern": "chop"
+  },
+  {
+   "id": "pull-throughs",
+   "name": "Pull-throughs",
+   "pic": null,
+   "pattern": "core_control"
+  },
+  {
+   "id": "regular-plank-pull",
+   "name": "Regular plank + pull",
+   "pic": null,
+   "pattern": "side_control"
+  },
+  {
+   "id": "shoulder-taps",
+   "name": "Shoulder taps",
+   "pic": null,
+   "pattern": "core_control"
+  },
+  {
+   "id": "side-planks-with-hip-lifts",
+   "name": "Side planks with hip lifts",
+   "pic": "side-plank",
+   "similar": true,
+   "pattern": "side_control"
+  },
+  {
+   "id": "sit-ups",
+   "name": "Sit ups",
+   "pic": "sit-ups",
+   "pattern": "situp"
+  },
+  {
+   "id": "squat-twist",
+   "name": "Squat & twist",
+   "pic": null,
+   "pattern": "chop"
+  },
+  {
+   "id": "suitcase-off-set-deadlifts",
+   "name": "Suitcase off-set deadlifts",
+   "pic": null,
+   "pattern": "offset_deadlift"
+  },
+  {
+   "id": "suitcases",
+   "name": "Suitcases",
+   "pic": null,
+   "pattern": "situp"
+  },
+  {
+   "id": "swiss-ball-crunch",
+   "name": "Swiss ball crunch",
+   "pic": null,
+   "pattern": "crunch"
+  },
+  {
+   "id": "v-ups",
+   "name": "V-ups",
+   "pic": "v-ups",
+   "pattern": "situp"
+  },
+  {
+   "id": "weighted-dead-bugs",
+   "name": "Weighted dead bugs",
+   "pic": "dead-bug",
+   "similar": true,
+   "pattern": "core_control"
+  },
+  {
+   "id": "weighted-hollow-holds",
+   "name": "Weighted hollow holds",
+   "pic": "hollow-body-hold",
+   "similar": true,
+   "pattern": "plank"
+  },
+  {
+   "id": "dumbbell-windmill",
+   "name": "Windmill",
+   "pic": "dumbbell-windmill",
+   "pattern": "side_bend"
+  },
+  {
+   "id": "wood-choppers",
+   "name": "Wood choppers",
+   "pic": null,
+   "pattern": "chop"
+  },
+  {
+   "id": "barbell-uppercuts",
+   "name": "Barbell uppercuts",
+   "pic": null,
+   "pattern": "press_landmine"
+  },
+  {
+   "id": "thruster",
+   "name": "Front squat to push press",
+   "pic": "thruster",
+   "pattern": "thruster"
+  },
+  {
+   "id": "kettlebell-clean",
+   "name": "Kettlebell clean",
+   "pic": null,
+   "pattern": "hip_power"
+  },
+  {
+   "id": "landmine-rotational-clean-to-press",
+   "name": "Landmine rotational clean to press",
+   "pic": null,
+   "pattern": "press_landmine"
+  },
+  {
+   "id": "landmine-thrusters",
+   "name": "Landmine thrusters",
+   "pic": null,
+   "pattern": "thruster"
+  },
+  {
+   "id": "squat-shoulder-press",
+   "name": "Squat shoulder press",
+   "pic": null,
+   "pattern": "thruster"
+  },
+  {
+   "id": "curtsy-step-downs",
+   "name": "Curtsy step downs",
+   "pic": null,
+   "pattern": "curtsy"
+  },
+  {
+   "id": "landmine-curtsy-lunge-with-knee-drive",
+   "name": "Landmine curtsy lunge with knee drive",
+   "pic": null,
+   "pattern": "curtsy"
+  },
+  {
+   "id": "reverse-hypers",
+   "name": "Reverse hypers",
+   "pic": null,
+   "pattern": "reverse_hyper"
+  },
+  {
+   "id": "band-resisted-standing-hip-extension-to-flexion",
+   "name": "Band-resisted standing hip extension to flexion",
+   "pic": null,
+   "pattern": "hip_flexion"
+  },
+  {
+   "id": "elevated-plank-banded-hip-flexor-marches",
+   "name": "Elevated plank banded hip flexor marches",
+   "pic": null,
+   "pattern": "hip_flexion"
+  },
+  {
+   "id": "hip-flexor-sit-ups",
+   "name": "Hip flexor sit ups",
+   "pic": null,
+   "pattern": "hip_flexion"
+  },
+  {
+   "id": "kb-hip-abductions",
+   "name": "Kettlebell hip abductions",
+   "pic": "standing-hip-abduction",
+   "similar": true,
+   "pattern": "hip_abduction"
+  },
+  {
+   "id": "lateral-heel-tap-to-weighted-hip-flexor-march",
+   "name": "Lateral heel tap to weighted hip flexor march",
+   "pic": null,
+   "pattern": "hip_flexion"
+  },
+  {
+   "id": "loaded-airplanes",
+   "name": "Loaded airplanes",
+   "pic": null,
+   "pattern": "hip_abduction",
+   "manual": true
+  },
+  {
+   "id": "supine-eccentric-hip-flexion",
+   "name": "Supine eccentric hip flexion",
+   "pic": null,
+   "pattern": "hip_flexion"
+  },
+  {
+   "id": "alternate-db-squats",
+   "name": "Alternate dumbbell squats",
+   "pic": "db-squat",
+   "similar": true,
+   "pattern": "squat_light"
+  },
+  {
+   "id": "ankle-dorsiflexion",
+   "name": "Ankle dorsiflexion",
+   "pic": null,
+   "pattern": "shin_raise"
+  },
+  {
+   "id": "backward-sled-walks",
+   "name": "Backward sled walks",
+   "pic": null,
+   "pattern": "sled"
+  },
+  {
+   "id": "copenhagen-plank-raises",
+   "name": "Copenhagen dips",
+   "pic": "copenhagen-plank-raises",
+   "pattern": "copenhagen",
+   "manual": true
+  },
+  {
+   "id": "full-rom-cyclist-squats",
+   "name": "Full ROM cyclist squats",
+   "pic": "heel-elevated-squat",
+   "similar": true,
+   "pattern": "squat_light"
+  },
+  {
+   "id": "goblet-lateral-lunges",
+   "name": "Goblet lateral lunges",
+   "pic": "side-lunge",
+   "similar": true,
+   "pattern": "lateral_lunge"
+  },
+  {
+   "id": "inclined-goblet-squat",
+   "name": "Inclined goblet squat",
+   "pic": "db-goblet-squat",
+   "similar": true,
+   "pattern": "squat_light"
+  },
+  {
+   "id": "isometric-split-squat",
+   "name": "Isometric lunge holds",
+   "pic": "isometric-split-squat",
+   "pattern": "lunge_hold"
+  },
+  {
+   "id": "kettlebell-swing",
+   "name": "Kettlebell swing",
+   "pic": "kettlebell-swing",
+   "pattern": "hip_power"
+  },
+  {
+   "id": "landmine-single-leg-rdl-with-row",
+   "name": "Landmine single-leg RDL with row",
+   "pic": null,
+   "pattern": "single_leg_hinge"
+  },
+  {
+   "id": "peterson-step-downs",
+   "name": "Peterson step downs",
+   "pic": null,
+   "pattern": "step_down"
+  },
+  {
+   "id": "rhythmic-loaded-deep-squats",
+   "name": "Rhythmic loaded deep squats",
+   "pic": null,
+   "pattern": "squat_light"
+  },
+  {
+   "id": "rhythmic-step-downs",
+   "name": "Rhythmic step downs",
+   "pic": null,
+   "pattern": "step_down"
+  },
+  {
+   "id": "safety-bar-squats",
+   "name": "Safety-bar squats",
+   "pic": "squat",
+   "similar": true,
+   "pattern": "squat"
+  },
+  {
+   "id": "short-copenhagen",
+   "name": "Short Copenhagen",
+   "pic": "bent-knee-copenhagen-raises",
+   "similar": true,
+   "pattern": "copenhagen"
+  },
+  {
+   "id": "single-leg-calf-raise",
+   "name": "Single-leg calf raises",
+   "pic": "single-leg-calf-raise",
+   "pattern": "calf_standing"
+  },
+  {
+   "id": "single-leg-romanian-deadlift",
+   "name": "Single-leg dumbbell Romanian deadlift",
+   "pic": "single-leg-romanian-deadlift",
+   "pattern": "single_leg_hinge"
+  },
+  {
+   "id": "sled-push",
+   "name": "Sled push",
+   "pic": "sled-push",
+   "pattern": "sled"
+  },
+  {
+   "id": "swinging-lunges",
+   "name": "Swinging lunges",
+   "pic": null,
+   "pattern": "lunge"
+  },
+  {
+   "id": "swinging-squats",
+   "name": "Swinging squats",
+   "pic": null,
+   "pattern": "squat_light"
+  },
+  {
+   "id": "tibialis-raises",
+   "name": "Tibialis raises",
+   "pic": null,
+   "pattern": "shin_raise"
+  },
+  {
+   "id": "tippy-toe-anchor-squat",
+   "name": "Tippy-toe anchor squat",
+   "pic": null,
+   "pattern": "squat_light"
+  },
+  {
+   "id": "walking-lunge",
+   "name": "Walking lunges",
+   "pic": "walking-lunge",
+   "pattern": "lunge"
+  },
+  {
+   "id": "wall-tibialis-raises",
+   "name": "Wall tibialis raises",
+   "pic": null,
+   "pattern": "shin_raise"
+  },
+  {
+   "id": "barbell-push-outs",
+   "name": "Barbell push outs",
+   "pic": null,
+   "pattern": "press_landmine"
+  },
+  {
+   "id": "pike-push-ups-feet-elevated",
+   "name": "Pike push-ups (feet elevated)",
+   "pic": "pike-push-ups",
+   "similar": true,
+   "pattern": "press_overhead",
+   "manual": true
+  },
+  {
+   "id": "plate-raises",
+   "name": "Plate raises",
+   "pic": null,
+   "pattern": "front_raise"
+  },
+  {
+   "id": "pseudo-planche-push-ups",
+   "name": "Pseudo planche push-ups",
+   "pic": "pseudo-planche-push-ups",
+   "pattern": "press_landmine",
+   "manual": true
+  },
+  {
+   "id": "upright-row-wide-grip",
+   "name": "Upright row (wide grip)",
+   "pic": "upright-row",
+   "similar": true,
+   "pattern": "upright_wide"
+  },
+  {
+   "id": "seated-leg-lifts",
+   "name": "Seated leg lifts",
+   "pic": null,
+   "pattern": "hip_flexion"
+  },
+  {
+   "id": "cossack-squat",
+   "name": "Cossack squat",
+   "pic": "cossack-squat",
+   "pattern": "lateral_lunge"
+  },
+  {
+   "id": "hip-dips",
+   "name": "Hip dips",
+   "pic": null,
+   "pattern": "side_control"
+  },
+  {
+   "id": "supine-windshield-wipers",
+   "name": "Windshield wipers",
+   "pic": "supine-windshield-wipers",
+   "pattern": "leg_over"
+  },
+  {
+   "id": "hip-thrust-with-tricep-press",
+   "name": "Hip thrust with tricep press",
+   "pic": null,
+   "pattern": "bridge"
+  },
+  {
+   "id": "lateral-step-ups",
+   "name": "Lateral step-ups",
+   "pic": null,
+   "pattern": "curtsy"
+  },
+  {
+   "id": "single-leg-glute-bridge",
+   "name": "Single leg glute bridge",
+   "pic": "single-leg-glute-bridge",
+   "pattern": "bridge"
+  },
+  {
+   "id": "copenhagen-plank",
+   "name": "Adductor leg lifts / Copenhagen plank",
+   "pic": "copenhagen-plank",
+   "pattern": "copenhagen",
+   "manual": true
+  },
+  {
+   "id": "step-ups",
+   "name": "Box step-up",
+   "pic": "step-ups",
+   "pattern": "step_down"
+  },
+  {
+   "id": "single-leg-box-squat",
+   "name": "Pistol squat to stool",
+   "pic": "single-leg-box-squat",
+   "pattern": "step_down",
+   "manual": true
+  },
+  {
+   "id": "side-lunge",
+   "name": "Standing lateral lunges",
+   "pic": "side-lunge",
+   "pattern": "lateral_lunge"
+  },
+  {
+   "id": "weighted-kneeling-lunges",
+   "name": "Weighted kneeling lunges",
+   "pic": null,
+   "pattern": "lunge"
+  },
+  {
+   "id": "incline-bench-medicine-ball-crunch",
+   "name": "Incline bench medicine ball crunch",
+   "pic": "decline-crunch",
+   "similar": true,
+   "pattern": "crunch"
+  },
+  {
+   "id": "hyperextension-bench-dumbbell-rotation",
+   "name": "Hyperextension bench dumbbell rotation",
+   "pic": null,
+   "pattern": "back_rotation"
+  },
+  {
+   "id": "kneeling-dumbbell-side-bend",
+   "name": "Kneeling dumbbell side bend",
+   "pic": "dumbbell-side-bend",
+   "similar": true,
+   "pattern": "side_bend"
+  },
+  {
+   "id": "weighted-back-extension",
+   "name": "Weighted back extension",
+   "pic": "back-extension",
+   "similar": true,
+   "pattern": "back_extension"
+  },
+  {
+   "id": "weighted-sit-up",
+   "name": "Weighted sit-up",
+   "pic": "sit-ups",
+   "similar": true,
+   "pattern": "situp"
+  },
+  {
+   "id": "cable-rotation",
+   "name": "Cable rotation",
+   "pic": null,
+   "pattern": "chop"
+  },
+  {
+   "id": "landmine-rotation",
+   "name": "Landmine rotation",
+   "pic": null,
+   "pattern": "chop"
+  },
+  {
+   "id": "suitcase-carry",
+   "name": "Suitcase carry",
+   "pic": "suitcase-carry",
+   "pattern": "side_carry"
+  },
+  {
+   "id": "offset-loaded-carry",
+   "name": "Offset-loaded carry",
+   "pic": "suitcase-carry",
+   "similar": true,
+   "pattern": "side_carry"
+  }
+ ],
+ "moves": [
+  {
+   "id": "childs-pose",
+   "name": "Child pose",
+   "pic": "childs-pose",
+   "role": "cool",
+   "muscles": [
+    "lats",
+    "lower_back"
+   ]
+  },
+  {
+   "id": "child-pose-reach",
+   "name": "Child pose reach",
+   "pic": null,
+   "role": "cool",
+   "muscles": [
+    "lats"
+   ]
+  },
+  {
+   "id": "child-pose-reach-throughs",
+   "name": "Child pose reach throughs",
+   "pic": "thread-the-needle-flow",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "lats",
+    "upper_back"
+   ]
+  },
+  {
+   "id": "athletic-twists",
+   "name": "Athletic twists",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "obliques",
+    "lower_back"
+   ]
+  },
+  {
+   "id": "aura-farmers",
+   "name": "Aura farmers",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "obliques"
+   ]
+  },
+  {
+   "id": "cobra-stretch",
+   "name": "Cobra stretch",
+   "pic": "cobra-stretch",
+   "role": "cool",
+   "muscles": [
+    "abs_upper",
+    "abs_lower"
+   ]
+  },
+  {
+   "id": "side-bends",
+   "name": "Side bends",
+   "pic": "standing-side-bend-flow",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "obliques"
+   ]
+  },
+  {
+   "id": "norwegian-4x4",
+   "name": "Norwegian 4x4",
+   "pic": null,
+   "role": "cardio",
+   "muscles": [
+    "quads"
+   ]
+  },
+  {
+   "id": "90-90-with-hip-thrust",
+   "name": "90/90 with hip thrust",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "glute_max",
+    "hip_flexors"
+   ]
+  },
+  {
+   "id": "active-pigeon-off-bench",
+   "name": "Active pigeon off bench",
+   "pic": "bench-figure-4-glute-stretch",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "glute_max",
+    "glute_med"
+   ]
+  },
+  {
+   "id": "bench-figure-4-glute-stretch",
+   "name": "Elevated pigeon stretch",
+   "pic": "bench-figure-4-glute-stretch",
+   "role": "cool",
+   "muscles": [
+    "glute_max",
+    "glute_med"
+   ]
+  },
+  {
+   "id": "knee-crossover-stretch",
+   "name": "Knee crossover stretch",
+   "pic": "supine-spinal-twist",
+   "similar": true,
+   "role": "cool",
+   "muscles": [
+    "glute_med",
+    "glute_max"
+   ]
+  },
+  {
+   "id": "knee-to-chest-stretch",
+   "name": "Knee holds",
+   "pic": "knee-to-chest-stretch",
+   "role": "cool",
+   "muscles": [
+    "glute_max",
+    "lower_back"
+   ]
+  },
+  {
+   "id": "pigeon-stretch",
+   "name": "Pigeon stretch",
+   "pic": "pigeon-stretch",
+   "role": "cool",
+   "muscles": [
+    "glute_max",
+    "glute_med"
+   ]
+  },
+  {
+   "id": "90-90-hip-shift-with-internal-rotation-lift-off",
+   "name": "90/90 hip shift with internal rotation lift off",
+   "pic": "90-90-switch",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "glute_med",
+    "adductors"
+   ]
+  },
+  {
+   "id": "deep-squat-knee-drop",
+   "name": "Deep squat + knee drop",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "adductors",
+    "glute_med"
+   ]
+  },
+  {
+   "id": "goblet-squat-prying",
+   "name": "Goblet squat prying",
+   "pic": "garland-pose",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "adductors",
+    "quads"
+   ]
+  },
+  {
+   "id": "kneeling-lunge-fold",
+   "name": "Kneeling lunge fold",
+   "pic": "low-lunge-to-half-split",
+   "similar": true,
+   "role": "cool",
+   "muscles": [
+    "hip_flexors",
+    "hams"
+   ]
+  },
+  {
+   "id": "lunge-reaches",
+   "name": "Lunge reaches",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "hip_flexors",
+    "quads"
+   ]
+  },
+  {
+   "id": "spiderman-rocks",
+   "name": "Spiderman rocks",
+   "pic": "lizard-stretch",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "hip_flexors",
+    "adductors"
+   ]
+  },
+  {
+   "id": "squat-prying",
+   "name": "Squat prying",
+   "pic": "garland-pose",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "adductors",
+    "quads"
+   ]
+  },
+  {
+   "id": "agility-ladder-drills",
+   "name": "Agility ladder drills",
+   "pic": null,
+   "role": "cardio",
+   "muscles": [
+    "gastroc"
+   ]
+  },
+  {
+   "id": "ankle-eversion",
+   "name": "Ankle eversion",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "soleus",
+    "tibialis"
+   ]
+  },
+  {
+   "id": "ankle-inversion",
+   "name": "Ankle inversion",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "soleus",
+    "tibialis"
+   ]
+  },
+  {
+   "id": "ankle-plantarflexion",
+   "name": "Ankle plantarflexion",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "gastroc",
+    "soleus"
+   ]
+  },
+  {
+   "id": "ankle-stabilisation",
+   "name": "Ankle stabilisation",
+   "pic": null,
+   "role": "hold",
+   "muscles": [
+    "tibialis",
+    "soleus"
+   ]
+  },
+  {
+   "id": "box-jump",
+   "name": "Box jumps",
+   "pic": "box-jump",
+   "role": "cardio",
+   "muscles": [
+    "quads",
+    "glute_max"
+   ]
+  },
+  {
+   "id": "broad-jumps",
+   "name": "Broad jumps",
+   "pic": null,
+   "role": "cardio",
+   "muscles": [
+    "glute_max",
+    "quads"
+   ]
+  },
+  {
+   "id": "standing-calf-stretch",
+   "name": "Calf stretch",
+   "pic": "standing-calf-stretch",
+   "role": "cool",
+   "muscles": [
+    "gastroc",
+    "soleus"
+   ]
+  },
+  {
+   "id": "cossack-squat-knee-rotation",
+   "name": "Cossack squat + knee rotation",
+   "pic": "cossack-squat",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "adductors",
+    "quads"
+   ]
+  },
+  {
+   "id": "downward-dog",
+   "name": "Downward facing dog",
+   "pic": "downward-dog",
+   "role": "cool",
+   "muscles": [
+    "gastroc",
+    "hams"
+   ]
+  },
+  {
+   "id": "drop-landing-learn-to-land",
+   "name": "Drop landing (learn to land)",
+   "pic": null,
+   "role": "cardio",
+   "muscles": [
+    "quads"
+   ]
+  },
+  {
+   "id": "foot-on-box-ankle-mobilization",
+   "name": "Foot on box ankle mobilization",
+   "pic": "bench-ankle-stretch",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "soleus",
+    "gastroc"
+   ]
+  },
+  {
+   "id": "jump-rope",
+   "name": "Jump rope",
+   "pic": "jump-rope",
+   "role": "cardio",
+   "muscles": [
+    "gastroc"
+   ]
+  },
+  {
+   "id": "bench-couch-stretch",
+   "name": "Kneeling couch stretch",
+   "pic": "bench-couch-stretch",
+   "role": "cool",
+   "muscles": [
+    "quads",
+    "hip_flexors"
+   ]
+  },
+  {
+   "id": "legs-up-the-wall",
+   "name": "Legs up the wall (breathe and relax)",
+   "pic": "legs-up-the-wall",
+   "role": "cool",
+   "muscles": [
+    "hams"
+   ]
+  },
+  {
+   "id": "max-vertical-jumps",
+   "name": "Max vertical jumps",
+   "pic": "jump-squat",
+   "similar": true,
+   "role": "cardio",
+   "muscles": [
+    "quads"
+   ]
+  },
+  {
+   "id": "monk-squats",
+   "name": "Monk squats",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "quads",
+    "adductors"
+   ]
+  },
+  {
+   "id": "quad-spiderman-rocks",
+   "name": "Quad Spiderman rocks",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "quads",
+    "hip_flexors"
+   ]
+  },
+  {
+   "id": "single-leg-bounce",
+   "name": "Single-leg bounce",
+   "pic": null,
+   "role": "cardio",
+   "muscles": [
+    "gastroc"
+   ]
+  },
+  {
+   "id": "straight-leg-lunge",
+   "name": "Straight leg lunge",
+   "pic": "pyramid-pose",
+   "similar": true,
+   "role": "cool",
+   "muscles": [
+    "hams"
+   ]
+  },
+  {
+   "id": "standing-forward-fold",
+   "name": "Toe touch / front fold",
+   "pic": "standing-forward-fold",
+   "role": "cool",
+   "muscles": [
+    "hams",
+    "lower_back"
+   ]
+  },
+  {
+   "id": "arm-circles",
+   "name": "Arm circles",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "delt_side",
+    "delt_front",
+    "delt_rear",
+    "chest_mid",
+    "chest_upper"
+   ]
+  },
+  {
+   "id": "kettlebell-halo",
+   "name": "Halos",
+   "pic": "kettlebell-halo",
+   "role": "warm",
+   "muscles": [
+    "delt_front",
+    "delt_side",
+    "delt_rear",
+    "traps",
+    "rotator"
+   ]
+  },
+  {
+   "id": "mcgregors",
+   "name": "McGregors",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "delt_side",
+    "delt_front",
+    "chest_mid"
+   ]
+  },
+  {
+   "id": "back-crackers",
+   "name": "Back crackers",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "obliques",
+    "lower_back"
+   ]
+  },
+  {
+   "id": "lateral-squat",
+   "name": "Lateral squat",
+   "pic": "side-lunge",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "adductors",
+    "quads"
+   ]
+  },
+  {
+   "id": "pogo-jumps",
+   "name": "Pogo jumps",
+   "pic": null,
+   "role": "cardio",
+   "muscles": [
+    "gastroc"
+   ]
+  },
+  {
+   "id": "body-waves",
+   "name": "Body waves",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "lower_back",
+    "abs_upper"
+   ]
+  },
+  {
+   "id": "thread-the-needle-flow",
+   "name": "Needle threads",
+   "pic": "thread-the-needle-flow",
+   "role": "warm",
+   "muscles": [
+    "upper_back",
+    "delt_rear",
+    "lats"
+   ]
+  },
+  {
+   "id": "puppy-pose",
+   "name": "Puppy pose",
+   "pic": "puppy-pose",
+   "role": "cool",
+   "muscles": [
+    "lats",
+    "delt_front",
+    "chest_upper"
+   ]
+  },
+  {
+   "id": "runners-stretch-lat-stretch",
+   "name": "Runners stretch + lat stretch",
+   "pic": null,
+   "role": "cool",
+   "muscles": [
+    "hip_flexors",
+    "lats"
+   ]
+  },
+  {
+   "id": "swimmers",
+   "name": "Swimmers",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "lower_back",
+    "upper_back",
+    "delt_rear"
+   ]
+  },
+  {
+   "id": "alt-toe-taps",
+   "name": "Alt toe taps",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "abs_lower",
+    "hams"
+   ]
+  },
+  {
+   "id": "half-kneeling-windmill",
+   "name": "Half-kneeling windmill",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "obliques",
+    "adductors"
+   ]
+  },
+  {
+   "id": "inchworm",
+   "name": "Inchworm crawl outs",
+   "pic": "inchworm",
+   "role": "warm",
+   "muscles": [
+    "abs_upper",
+    "hams",
+    "delt_front",
+    "chest_mid"
+   ]
+  },
+  {
+   "id": "standing-windmill",
+   "name": "Standing windmill",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "obliques",
+    "hams"
+   ]
+  },
+  {
+   "id": "trunk-twists",
+   "name": "Trunk twists",
+   "pic": "torso-twists",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "obliques"
+   ]
+  },
+  {
+   "id": "90-90-hold",
+   "name": "90/90 folds",
+   "pic": "90-90-hold",
+   "role": "cool",
+   "muscles": [
+    "glute_max",
+    "glute_med"
+   ]
+  },
+  {
+   "id": "figure-4",
+   "name": "Figure 4",
+   "pic": "bench-figure-4-glute-stretch",
+   "similar": true,
+   "role": "cool",
+   "muscles": [
+    "glute_max",
+    "glute_med"
+   ]
+  },
+  {
+   "id": "supported-single-leg-stand",
+   "name": "Single-leg balance",
+   "pic": "supported-single-leg-stand",
+   "role": "hold",
+   "muscles": [
+    "glute_med"
+   ]
+  },
+  {
+   "id": "single-leg-balance-foot-on-stool",
+   "name": "Single-leg balance (foot on stool)",
+   "pic": null,
+   "role": "hold",
+   "muscles": [
+    "glute_med"
+   ]
+  },
+  {
+   "id": "tabletop-knee-lifts",
+   "name": "Tabletop knee lifts",
+   "pic": "glute-kickback",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "glute_max",
+    "glute_med"
+   ]
+  },
+  {
+   "id": "90-90-switch",
+   "name": "90/90 switches",
+   "pic": "90-90-switch",
+   "role": "warm",
+   "muscles": [
+    "glute_med",
+    "glute_max",
+    "adductors"
+   ]
+  },
+  {
+   "id": "deep-squat-hold",
+   "name": "Deep squat hold",
+   "pic": "deep-squat-hold",
+   "role": "hold",
+   "muscles": [
+    "adductors",
+    "quads",
+    "soleus"
+   ]
+  },
+  {
+   "id": "deep-squat-knee-drives",
+   "name": "Deep squat knee drives",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "adductors",
+    "glute_med"
+   ]
+  },
+  {
+   "id": "deficit-hip-flexor-mobility",
+   "name": "Deficit hip flexor mobility",
+   "pic": "half-kneeling-hip-flexor-rock",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "hip_flexors"
+   ]
+  },
+  {
+   "id": "hip-flexor-extension",
+   "name": "Hip flexor extension",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "hip_flexors"
+   ]
+  },
+  {
+   "id": "half-kneeling-hip-flexor-rock",
+   "name": "Hip flexor mobility",
+   "pic": "half-kneeling-hip-flexor-rock",
+   "role": "warm",
+   "muscles": [
+    "hip_flexors",
+    "quads"
+   ]
+  },
+  {
+   "id": "kneeling-90-90-hip-rotations",
+   "name": "Kneeling 90/90 hip rotations",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "glute_med",
+    "adductors"
+   ]
+  },
+  {
+   "id": "kneeling-hip-flexor-stretch",
+   "name": "Kneeling hip flexor stretch",
+   "pic": "kneeling-hip-flexor-stretch",
+   "role": "cool",
+   "muscles": [
+    "hip_flexors",
+    "quads"
+   ]
+  },
+  {
+   "id": "kneeling-leg-swings",
+   "name": "Kneeling leg swings",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "glute_med",
+    "adductors"
+   ]
+  },
+  {
+   "id": "kneeling-lunge-thrusts",
+   "name": "Kneeling lunge thrusts",
+   "pic": "half-kneeling-hip-flexor-rock",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "hip_flexors",
+    "glute_max"
+   ]
+  },
+  {
+   "id": "loaded-squat-with-hip-internal-rotation",
+   "name": "Loaded squat with hip internal rotation",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "glute_med",
+    "adductors"
+   ]
+  },
+  {
+   "id": "low-lunge-flow",
+   "name": "Low lunge flow",
+   "pic": "downward-dog-to-low-lunge",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "hip_flexors",
+    "hams"
+   ]
+  },
+  {
+   "id": "low-lunge-to-half-split",
+   "name": "Lunge to half split",
+   "pic": "low-lunge-to-half-split",
+   "role": "warm",
+   "muscles": [
+    "hams",
+    "hip_flexors"
+   ]
+  },
+  {
+   "id": "single-leg-balance-with-knee-drive",
+   "name": "Single-leg balance with knee drive",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "glute_med",
+    "hip_flexors"
+   ]
+  },
+  {
+   "id": "spiderman-lunge",
+   "name": "Spiderman lunge",
+   "pic": "lizard-stretch",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "hip_flexors",
+    "adductors",
+    "hams"
+   ]
+  },
+  {
+   "id": "spiderman-lunge-off-box",
+   "name": "Spiderman lunge off box",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "hip_flexors",
+    "adductors"
+   ]
+  },
+  {
+   "id": "standing-knee-drives",
+   "name": "Standing knee drives",
+   "pic": "high-knees",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "hip_flexors"
+   ]
+  },
+  {
+   "id": "supported-squat-with-hip-internal-rotation",
+   "name": "Supported squat with hip internal rotation",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "glute_med",
+    "adductors"
+   ]
+  },
+  {
+   "id": "worlds-greatest-stretch",
+   "name": "World’s greatest stretch",
+   "pic": "worlds-greatest-stretch",
+   "role": "warm",
+   "muscles": [
+    "hip_flexors",
+    "hams",
+    "upper_back",
+    "obliques"
+   ]
+  },
+  {
+   "id": "adductor-rocks",
+   "name": "Adductor rocks",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "adductors"
+   ]
+  },
+  {
+   "id": "ankle-dorsiflexion-plantar-flexion",
+   "name": "Ankle dorsiflexion – plantar flexion",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "soleus",
+    "gastroc",
+    "tibialis"
+   ]
+  },
+  {
+   "id": "backward-walking",
+   "name": "Backward walking",
+   "pic": null,
+   "role": "cardio",
+   "muscles": [
+    "quads"
+   ]
+  },
+  {
+   "id": "banded-ankle-mobility",
+   "name": "Banded ankle mobility",
+   "pic": "banded-ankle-stretch",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "soleus",
+    "gastroc"
+   ]
+  },
+  {
+   "id": "butterfly-stretch",
+   "name": "Butterfly",
+   "pic": "butterfly-stretch",
+   "role": "cool",
+   "muscles": [
+    "adductors"
+   ]
+  },
+  {
+   "id": "bodyweight-squat",
+   "name": "Deep squats",
+   "pic": "bodyweight-squat",
+   "role": "warm",
+   "muscles": [
+    "quads",
+    "glute_max",
+    "adductors"
+   ]
+  },
+  {
+   "id": "elephant-walks",
+   "name": "Elephant walks",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "hams",
+    "gastroc"
+   ]
+  },
+  {
+   "id": "hamstring-extensions",
+   "name": "Hamstring extensions",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "hams"
+   ]
+  },
+  {
+   "id": "wall-hamstring-stretch",
+   "name": "Hamstring stretch",
+   "pic": "wall-hamstring-stretch",
+   "role": "cool",
+   "muscles": [
+    "hams"
+   ]
+  },
+  {
+   "id": "head-to-knee-pose",
+   "name": "Head to knee",
+   "pic": "head-to-knee-pose",
+   "role": "cool",
+   "muscles": [
+    "hams"
+   ]
+  },
+  {
+   "id": "kneeling-ankle-mobs",
+   "name": "Kneeling ankle mobs",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "soleus",
+    "tibialis"
+   ]
+  },
+  {
+   "id": "kneeling-quad-stretch",
+   "name": "Kneeling quad stretch",
+   "pic": null,
+   "role": "cool",
+   "muscles": [
+    "quads"
+   ]
+  },
+  {
+   "id": "kneeling-toe-stretch",
+   "name": "Kneeling toe stretch",
+   "pic": null,
+   "role": "cool",
+   "muscles": [
+    "soleus"
+   ]
+  },
+  {
+   "id": "lacrosse-ball-foot-roll",
+   "name": "Lacrosse ball foot roll",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "soleus"
+   ]
+  },
+  {
+   "id": "open-half-kneel-adductor-mobs",
+   "name": "Open half-kneel adductor mobs",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "adductors"
+   ]
+  },
+  {
+   "id": "seated-straddle-stretch",
+   "name": "Pancake fold",
+   "pic": "seated-straddle-stretch",
+   "role": "cool",
+   "muscles": [
+    "adductors",
+    "hams"
+   ]
+  },
+  {
+   "id": "standing-quad-stretch",
+   "name": "Quad stretch",
+   "pic": "standing-quad-stretch",
+   "role": "cool",
+   "muscles": [
+    "quads"
+   ]
+  },
+  {
+   "id": "seated-forward-fold",
+   "name": "Seated hamstring stretch",
+   "pic": "seated-forward-fold",
+   "role": "cool",
+   "muscles": [
+    "hams"
+   ]
+  },
+  {
+   "id": "side-to-side-squat",
+   "name": "Side-to-side squat",
+   "pic": "cossack-squat",
+   "similar": true,
+   "role": "warm",
+   "muscles": [
+    "adductors",
+    "quads"
+   ]
+  },
+  {
+   "id": "split-stance-adductor-mobility",
+   "name": "Split stance adductor mobility",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "adductors"
+   ]
+  },
+  {
+   "id": "bench-hamstring-stretch",
+   "name": "Standing hamstring stretch (foot on stool)",
+   "pic": "bench-hamstring-stretch",
+   "role": "cool",
+   "muscles": [
+    "hams"
+   ]
+  },
+  {
+   "id": "strides",
+   "name": "Strides",
+   "pic": null,
+   "role": "cardio",
+   "muscles": [
+    "hams"
+   ]
+  },
+  {
+   "id": "suspension-trainer-lean-back",
+   "name": "Suspension trainer lean back",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "quads"
+   ]
+  },
+  {
+   "id": "tabletop-groin-rocks",
+   "name": "Tabletop groin rocks",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "adductors"
+   ]
+  },
+  {
+   "id": "toe-curls",
+   "name": "Toe curls",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "soleus"
+   ]
+  },
+  {
+   "id": "crab-reaches",
+   "name": "Crab reaches",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "delt_rear",
+    "delt_front",
+    "chest_mid",
+    "tri_long"
+   ]
+  },
+  {
+   "id": "shoulder-dislocations",
+   "name": "Shoulder dislocations",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "delt_front",
+    "delt_rear",
+    "chest_mid",
+    "chest_upper",
+    "rotator"
+   ]
+  },
+  {
+   "id": "torso-twists",
+   "name": "Body twists",
+   "pic": "torso-twists",
+   "role": "warm",
+   "muscles": [
+    "obliques",
+    "lower_back"
+   ]
+  },
+  {
+   "id": "cat-cow",
+   "name": "Cat cow",
+   "pic": "cat-cow",
+   "role": "warm",
+   "muscles": [
+    "lower_back",
+    "upper_back",
+    "lats"
+   ]
+  },
+  {
+   "id": "childs-pose-to-cobra",
+   "name": "Child’s pose to cobra",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "lower_back",
+    "lats",
+    "abs_upper"
+   ]
+  },
+  {
+   "id": "cobra-with-twists",
+   "name": "Cobra with twists",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "obliques",
+    "abs_upper",
+    "lower_back"
+   ]
+  },
+  {
+   "id": "heel-sit-t-spine-rotations",
+   "name": "Heel sit T-spine rotations",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "upper_back",
+    "obliques",
+    "delt_rear"
+   ]
+  },
+  {
+   "id": "low-box-seated-t-spine-rotations",
+   "name": "Low box seated T-spine rotations",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "upper_back",
+    "obliques"
+   ]
+  },
+  {
+   "id": "scorpions",
+   "name": "Scorpions",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "obliques",
+    "chest_mid",
+    "hip_flexors"
+   ]
+  },
+  {
+   "id": "seated-spinal-twist",
+   "name": "Seated spinal twist",
+   "pic": "seated-spinal-twist",
+   "role": "cool",
+   "muscles": [
+    "obliques",
+    "lower_back"
+   ]
+  },
+  {
+   "id": "thoracic-rotations",
+   "name": "Thoracic rotations",
+   "pic": null,
+   "role": "warm",
+   "muscles": [
+    "upper_back",
+    "obliques",
+    "lats"
+   ]
+  }
+ ],
+ "reels": {
+  "band-assisted-dips": [
+   {
+    "url": "https://www.instagram.com/reel/DEfksMIOS-X/",
+    "by": "aaronmartin.fit"
+   }
+  ],
+  "dumbbell-pronation-and-supination": [
+   {
+    "url": "https://www.instagram.com/reel/DhQIpT1x_to/",
+    "by": "get.gymnast.fit"
+   }
+  ],
+  "lean-back-with-finger-support-on-bar": [
+   {
+    "url": "https://www.instagram.com/reel/DhQIpT1x_to/",
+    "by": "get.gymnast.fit"
+   }
+  ],
+  "pike-press-hold-on-fingers": [
+   {
+    "url": "https://www.instagram.com/reel/DhQIpT1x_to/",
+    "by": "get.gymnast.fit"
+   }
+  ],
+  "pike-press-on-fingers": [
+   {
+    "url": "https://www.instagram.com/reel/DhQIpT1x_to/",
+    "by": "get.gymnast.fit"
+   }
+  ],
+  "side-to-side-swings-with-hands-off-bar": [
+   {
+    "url": "https://www.instagram.com/reel/DhQIpT1x_to/",
+    "by": "get.gymnast.fit"
+   }
+  ],
+  "supinated-fist-plank-on-box": [
+   {
+    "url": "https://www.instagram.com/reel/DhQIpT1x_to/",
+    "by": "get.gymnast.fit"
+   }
+  ],
+  "supinated-plank-on-box": [
+   {
+    "url": "https://www.instagram.com/reel/DhQIpT1x_to/",
+    "by": "get.gymnast.fit"
+   }
+  ],
+  "weighted-dips": [
+   {
+    "url": "https://www.instagram.com/reel/DEfksMIOS-X/",
+    "by": "aaronmartin.fit"
+   }
+  ],
+  "hyperextension-hold-bench": [
+   {
+    "url": "https://www.instagram.com/reel/DgQGQkEhQxK/",
+    "by": "tailoredfit"
+   }
+  ],
+  "childs-pose": [
+   {
+    "url": "https://www.instagram.com/reel/DSfmGnriXi5/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "child-pose-reach": [
+   {
+    "url": "https://www.instagram.com/reel/DSfmGnriXi5/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "child-pose-reach-throughs": [
+   {
+    "url": "https://www.instagram.com/reel/DSfmGnriXi5/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "inverted-row": [
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   }
+  ],
+  "prone-cobra-hold": [
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   }
+  ],
+  "rope-climb": [
+   {
+    "url": "https://www.instagram.com/reel/DgFgXh4RY6d/",
+    "by": "itsameeera"
+   }
+  ],
+  "deficit-push-ups": [
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   }
+  ],
+  "plyo-push-up": [
+   {
+    "url": "https://www.instagram.com/reel/DcbT1Qmu1b7/",
+    "by": "jpark_fit"
+   }
+  ],
+  "push-up": [
+   {
+    "url": "https://www.instagram.com/reel/Df2JCYtI5vf/",
+    "by": "highperformance"
+   }
+  ],
+  "athletic-twists": [
+   {
+    "url": "https://www.instagram.com/reel/DQwvUjmCTAY/",
+    "by": "trevorsinstinct"
+   }
+  ],
+  "aura-farmers": [
+   {
+    "url": "https://www.instagram.com/reel/DQwvUjmCTAY/",
+    "by": "trevorsinstinct"
+   }
+  ],
+  "band-suitcase-carry": [
+   {
+    "url": "https://www.instagram.com/reel/DCWjhiNy-wF/",
+    "by": "darrenliufitness"
+   }
+  ],
+  "banded-dead-bug": [
+   {
+    "url": "https://www.instagram.com/reel/DCWjhiNy-wF/",
+    "by": "darrenliufitness"
+   }
+  ],
+  "bear-plank-pass-through": [
+   {
+    "url": "https://www.instagram.com/reel/DT0pZ1QkTyt/",
+    "by": "austingreto"
+   }
+  ],
+  "cobra-stretch": [
+   {
+    "url": "https://www.instagram.com/reel/DSfmGnriXi5/",
+    "by": "tayroduncut_"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dc84Z7BCQRF/",
+    "by": "swankyfit"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DcjG_PfgISX/",
+    "by": "jpark_fit"
+   }
+  ],
+  "cocoons": [
+   {
+    "url": "https://www.instagram.com/reel/DJ7XFzjIODD/",
+    "by": "gainsbybrains"
+   }
+  ],
+  "half-kneeling-dumbbell-lifts": [
+   {
+    "url": "https://www.instagram.com/reel/DgQGQkEhQxK/",
+    "by": "tailoredfit"
+   }
+  ],
+  "high-plank-band-pull": [
+   {
+    "url": "https://www.instagram.com/reel/DCWjhiNy-wF/",
+    "by": "darrenliufitness"
+   }
+  ],
+  "hip-lift": [
+   {
+    "url": "https://www.instagram.com/reel/DJ7XFzjIODD/",
+    "by": "gainsbybrains"
+   }
+  ],
+  "isometric-hold": [
+   {
+    "url": "https://www.instagram.com/reel/Dc_lnQaBA88/",
+    "by": "bossyourgame"
+   }
+  ],
+  "kb-drags": [
+   {
+    "url": "https://www.instagram.com/reel/DFjqYuPtSuA/",
+    "by": "themartinmethod"
+   }
+  ],
+  "landmine-kneeling-rotations": [
+   {
+    "url": "https://www.instagram.com/reel/DgFgXh4RY6d/",
+    "by": "itsameeera"
+   }
+  ],
+  "leg-lift-overs": [
+   {
+    "url": "https://www.instagram.com/reel/DT0pZ1QkTyt/",
+    "by": "austingreto"
+   }
+  ],
+  "leg-raises-with-lift": [
+   {
+    "url": "https://www.instagram.com/reel/DJ7XFzjIODD/",
+    "by": "gainsbybrains"
+   }
+  ],
+  "overhead-march": [
+   {
+    "url": "https://www.instagram.com/reel/DFjqYuPtSuA/",
+    "by": "themartinmethod"
+   }
+  ],
+  "plate-circles": [
+   {
+    "url": "https://www.instagram.com/reel/DcbT1Qmu1b7/",
+    "by": "jpark_fit"
+   }
+  ],
+  "pull-throughs": [
+   {
+    "url": "https://www.instagram.com/reel/DeSbjc0yGme/",
+    "by": "jessicamakanoa"
+   }
+  ],
+  "regular-plank-pull": [
+   {
+    "url": "https://www.instagram.com/reel/DCWjhiNy-wF/",
+    "by": "darrenliufitness"
+   }
+  ],
+  "shoulder-taps": [
+   {
+    "url": "https://www.instagram.com/reel/Dc_lnQaBA88/",
+    "by": "bossyourgame"
+   }
+  ],
+  "side-bends": [
+   {
+    "url": "https://www.instagram.com/reel/DQwvUjmCTAY/",
+    "by": "trevorsinstinct"
+   }
+  ],
+  "side-planks-with-hip-lifts": [
+   {
+    "url": "https://www.instagram.com/reel/DgQGQkEhQxK/",
+    "by": "tailoredfit"
+   }
+  ],
+  "sit-ups": [
+   {
+    "url": "https://www.instagram.com/reel/DJ7XFzjIODD/",
+    "by": "gainsbybrains"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Df2JCYtI5vf/",
+    "by": "highperformance"
+   }
+  ],
+  "squat-twist": [
+   {
+    "url": "https://www.instagram.com/reel/DeSbjc0yGme/",
+    "by": "jessicamakanoa"
+   }
+  ],
+  "suitcase-off-set-deadlifts": [
+   {
+    "url": "https://www.instagram.com/reel/DCWjhiNy-wF/",
+    "by": "darrenliufitness"
+   }
+  ],
+  "suitcases": [
+   {
+    "url": "https://www.instagram.com/reel/Dc_lnQaBA88/",
+    "by": "bossyourgame"
+   }
+  ],
+  "swiss-ball-crunch": [
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   }
+  ],
+  "v-ups": [
+   {
+    "url": "https://www.instagram.com/reel/DJ7XFzjIODD/",
+    "by": "gainsbybrains"
+   }
+  ],
+  "weighted-dead-bugs": [
+   {
+    "url": "https://www.instagram.com/reel/DFjqYuPtSuA/",
+    "by": "themartinmethod"
+   }
+  ],
+  "weighted-hollow-holds": [
+   {
+    "url": "https://www.instagram.com/reel/DFjqYuPtSuA/",
+    "by": "themartinmethod"
+   }
+  ],
+  "dumbbell-windmill": [
+   {
+    "url": "https://www.instagram.com/reel/DFjqYuPtSuA/",
+    "by": "themartinmethod"
+   }
+  ],
+  "wood-choppers": [
+   {
+    "url": "https://www.instagram.com/reel/DeSbjc0yGme/",
+    "by": "jessicamakanoa"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DT0pZ1QkTyt/",
+    "by": "austingreto"
+   }
+  ],
+  "barbell-uppercuts": [
+   {
+    "url": "https://www.instagram.com/reel/DcbT1Qmu1b7/",
+    "by": "jpark_fit"
+   }
+  ],
+  "thruster": [
+   {
+    "url": "https://www.instagram.com/p/DctK_bFEa-z/",
+    "by": "andrecrews"
+   }
+  ],
+  "kettlebell-clean": [
+   {
+    "url": "https://www.instagram.com/reel/DKdgwj8R5kq/",
+    "by": "intrinsic_motion"
+   }
+  ],
+  "landmine-rotational-clean-to-press": [
+   {
+    "url": "https://www.instagram.com/reel/DgFgXh4RY6d/",
+    "by": "itsameeera"
+   }
+  ],
+  "landmine-thrusters": [
+   {
+    "url": "https://www.instagram.com/reel/DgFgXh4RY6d/",
+    "by": "itsameeera"
+   }
+  ],
+  "norwegian-4x4": [
+   {
+    "url": "https://www.instagram.com/reel/DabyWjkss1M/",
+    "by": "flynn.pt"
+   }
+  ],
+  "squat-shoulder-press": [
+   {
+    "url": "https://www.instagram.com/reel/DgSZ_eMz660/",
+    "by": "real.bo.moves"
+   }
+  ],
+  "90-90-with-hip-thrust": [
+   {
+    "url": "https://www.instagram.com/reel/DBu0hRPy_Wg/",
+    "by": "darrenliufitness"
+   }
+  ],
+  "active-pigeon-off-bench": [
+   {
+    "url": "https://www.instagram.com/reel/DLC2RpHOCSw/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "curtsy-step-downs": [
+   {
+    "url": "https://www.instagram.com/reel/DMs_NrQNwnd/",
+    "by": "valentinaathletic"
+   }
+  ],
+  "bench-figure-4-glute-stretch": [
+   {
+    "url": "https://www.instagram.com/reel/DBu0hRPy_Wg/",
+    "by": "darrenliufitness"
+   }
+  ],
+  "knee-crossover-stretch": [
+   {
+    "url": "https://www.instagram.com/reel/DSfmGnriXi5/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "knee-to-chest-stretch": [
+   {
+    "url": "https://www.instagram.com/reel/DSfmGnriXi5/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "landmine-curtsy-lunge-with-knee-drive": [
+   {
+    "url": "https://www.instagram.com/reel/DgFgXh4RY6d/",
+    "by": "itsameeera"
+   }
+  ],
+  "pigeon-stretch": [
+   {
+    "url": "https://www.instagram.com/reel/DSfmGnriXi5/",
+    "by": "tayroduncut_"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DLC2RpHOCSw/",
+    "by": "jasonandlaurenpak"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dc84Z7BCQRF/",
+    "by": "swankyfit"
+   }
+  ],
+  "reverse-hypers": [
+   {
+    "url": "https://www.instagram.com/reel/DgQGQkEhQxK/",
+    "by": "tailoredfit"
+   }
+  ],
+  "90-90-hip-shift-with-internal-rotation-lift-off": [
+   {
+    "url": "https://www.instagram.com/reel/DLC2RpHOCSw/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "band-resisted-standing-hip-extension-to-flexion": [
+   {
+    "url": "https://www.instagram.com/reel/DS2OFS_DhMC/",
+    "by": "dr.gabygo"
+   }
+  ],
+  "deep-squat-knee-drop": [
+   {
+    "url": "https://www.instagram.com/reel/DBu0hRPy_Wg/",
+    "by": "darrenliufitness"
+   }
+  ],
+  "elevated-plank-banded-hip-flexor-marches": [
+   {
+    "url": "https://www.instagram.com/reel/DS2OFS_DhMC/",
+    "by": "dr.gabygo"
+   }
+  ],
+  "goblet-squat-prying": [
+   {
+    "url": "https://www.instagram.com/reel/DLC2RpHOCSw/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "hip-flexor-sit-ups": [
+   {
+    "url": "https://www.instagram.com/p/DdZnQgCmS3X/",
+    "by": "protein.papi_"
+   }
+  ],
+  "kb-hip-abductions": [
+   {
+    "url": "https://www.instagram.com/p/DdZnQgCmS3X/",
+    "by": "protein.papi_"
+   }
+  ],
+  "kneeling-lunge-fold": [
+   {
+    "url": "https://www.instagram.com/reel/DSfmGnriXi5/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "lateral-heel-tap-to-weighted-hip-flexor-march": [
+   {
+    "url": "https://www.instagram.com/reel/DS2OFS_DhMC/",
+    "by": "dr.gabygo"
+   }
+  ],
+  "loaded-airplanes": [
+   {
+    "url": "https://www.instagram.com/p/DdZnQgCmS3X/",
+    "by": "protein.papi_"
+   }
+  ],
+  "lunge-reaches": [
+   {
+    "url": "https://www.instagram.com/reel/DQwvUjmCTAY/",
+    "by": "trevorsinstinct"
+   }
+  ],
+  "spiderman-rocks": [
+   {
+    "url": "https://www.instagram.com/reel/DLC2RpHOCSw/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "squat-prying": [
+   {
+    "url": "https://www.instagram.com/reel/DLC2RpHOCSw/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "supine-eccentric-hip-flexion": [
+   {
+    "url": "https://www.instagram.com/reel/DS2OFS_DhMC/",
+    "by": "dr.gabygo"
+   }
+  ],
+  "agility-ladder-drills": [
+   {
+    "url": "https://www.instagram.com/reel/DChGtpAxut-/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "alternate-db-squats": [
+   {
+    "url": "https://www.instagram.com/reel/DgSZ_eMz660/",
+    "by": "real.bo.moves"
+   }
+  ],
+  "ankle-dorsiflexion": [
+   {
+    "url": "https://www.instagram.com/reel/Ddt4TcyOYxB/",
+    "by": "megtoc_fitness"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dfhm-d7oMws/",
+    "by": "soffvieh"
+   }
+  ],
+  "ankle-eversion": [
+   {
+    "url": "https://www.instagram.com/reel/Ddt4TcyOYxB/",
+    "by": "megtoc_fitness"
+   }
+  ],
+  "ankle-inversion": [
+   {
+    "url": "https://www.instagram.com/reel/Ddt4TcyOYxB/",
+    "by": "megtoc_fitness"
+   }
+  ],
+  "ankle-plantarflexion": [
+   {
+    "url": "https://www.instagram.com/reel/Ddt4TcyOYxB/",
+    "by": "megtoc_fitness"
+   }
+  ],
+  "ankle-stabilisation": [
+   {
+    "url": "https://www.instagram.com/reel/Ddt4TcyOYxB/",
+    "by": "megtoc_fitness"
+   }
+  ],
+  "backward-sled-walks": [
+   {
+    "url": "https://www.instagram.com/reel/DKhb9YiOIYI/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "box-jump": [
+   {
+    "url": "https://www.instagram.com/p/DdWwYNXlYUK/",
+    "by": "gsmityy"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DRcgJTQkQIc/",
+    "by": "zaidabedd"
+   }
+  ],
+  "broad-jumps": [
+   {
+    "url": "https://www.instagram.com/reel/DRcgJTQkQIc/",
+    "by": "zaidabedd"
+   }
+  ],
+  "standing-calf-stretch": [
+   {
+    "url": "https://www.instagram.com/reel/DChGtpAxut-/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "copenhagen-plank-raises": [
+   {
+    "url": "https://www.instagram.com/p/DdZnQgCmS3X/",
+    "by": "protein.papi_"
+   }
+  ],
+  "cossack-squat-knee-rotation": [
+   {
+    "url": "https://www.instagram.com/reel/DBu0hRPy_Wg/",
+    "by": "darrenliufitness"
+   }
+  ],
+  "downward-dog": [
+   {
+    "url": "https://www.instagram.com/reel/DSfmGnriXi5/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "drop-landing-learn-to-land": [
+   {
+    "url": "https://www.instagram.com/reel/DRcgJTQkQIc/",
+    "by": "zaidabedd"
+   }
+  ],
+  "foot-on-box-ankle-mobilization": [
+   {
+    "url": "https://www.instagram.com/reel/DLFcRvtuORh/",
+    "by": "jasonandlaurenpak"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DFNhyt_RLdn/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "full-rom-cyclist-squats": [
+   {
+    "url": "https://www.instagram.com/reel/DKhb9YiOIYI/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "goblet-lateral-lunges": [
+   {
+    "url": "https://www.instagram.com/reel/DYfIUGDxVsc/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "inclined-goblet-squat": [
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   }
+  ],
+  "isometric-split-squat": [
+   {
+    "url": "https://www.instagram.com/reel/DKhb9YiOIYI/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "jump-rope": [
+   {
+    "url": "https://www.instagram.com/reel/DcbT1Qmu1b7/",
+    "by": "jpark_fit"
+   }
+  ],
+  "kettlebell-swing": [
+   {
+    "url": "https://www.instagram.com/reel/DKdgwj8R5kq/",
+    "by": "intrinsic_motion"
+   }
+  ],
+  "bench-couch-stretch": [
+   {
+    "url": "https://www.instagram.com/reel/DSfmGnriXi5/",
+    "by": "tayroduncut_"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DgQeju-vOOd/",
+    "by": "christina.hardway"
+   }
+  ],
+  "landmine-single-leg-rdl-with-row": [
+   {
+    "url": "https://www.instagram.com/reel/DgFgXh4RY6d/",
+    "by": "itsameeera"
+   }
+  ],
+  "legs-up-the-wall": [
+   {
+    "url": "https://www.instagram.com/reel/DSfmGnriXi5/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "max-vertical-jumps": [
+   {
+    "url": "https://www.instagram.com/reel/DRcgJTQkQIc/",
+    "by": "zaidabedd"
+   }
+  ],
+  "monk-squats": [
+   {
+    "url": "https://www.instagram.com/reel/DQwvUjmCTAY/",
+    "by": "trevorsinstinct"
+   }
+  ],
+  "peterson-step-downs": [
+   {
+    "url": "https://www.instagram.com/reel/DMs_NrQNwnd/",
+    "by": "valentinaathletic"
+   }
+  ],
+  "quad-spiderman-rocks": [
+   {
+    "url": "https://www.instagram.com/reel/DLC2RpHOCSw/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "rhythmic-loaded-deep-squats": [
+   {
+    "url": "https://www.instagram.com/reel/DKhb9YiOIYI/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "rhythmic-step-downs": [
+   {
+    "url": "https://www.instagram.com/reel/DKhb9YiOIYI/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "safety-bar-squats": [
+   {
+    "url": "https://www.instagram.com/p/DdWwYNXlYUK/",
+    "by": "gsmityy"
+   }
+  ],
+  "short-copenhagen": [
+   {
+    "url": "https://www.instagram.com/reel/DYfIUGDxVsc/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "single-leg-bounce": [
+   {
+    "url": "https://www.instagram.com/reel/DRcgJTQkQIc/",
+    "by": "zaidabedd"
+   }
+  ],
+  "single-leg-calf-raise": [
+   {
+    "url": "https://www.instagram.com/p/DdWwYNXlYUK/",
+    "by": "gsmityy"
+   }
+  ],
+  "single-leg-romanian-deadlift": [
+   {
+    "url": "https://www.instagram.com/p/DdWwYNXlYUK/",
+    "by": "gsmityy"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DMs_NrQNwnd/",
+    "by": "valentinaathletic"
+   },
+   {
+    "url": "https://www.instagram.com/p/DhYcKlgmfxV/?img_index=7",
+    "by": "protein.papi_"
+   }
+  ],
+  "sled-push": [
+   {
+    "url": "https://www.instagram.com/p/DdWwYNXlYUK/",
+    "by": "gsmityy"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DBu0hRPy_Wg/",
+    "by": "darrenliufitness"
+   }
+  ],
+  "straight-leg-lunge": [
+   {
+    "url": "https://www.instagram.com/reel/DSfmGnriXi5/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "swinging-lunges": [
+   {
+    "url": "https://www.instagram.com/reel/DgSZ_eMz660/",
+    "by": "real.bo.moves"
+   }
+  ],
+  "swinging-squats": [
+   {
+    "url": "https://www.instagram.com/reel/DgSZ_eMz660/",
+    "by": "real.bo.moves"
+   }
+  ],
+  "tibialis-raises": [
+   {
+    "url": "https://www.instagram.com/reel/DMs_NrQNwnd/",
+    "by": "valentinaathletic"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DcjG_PfgISX/",
+    "by": "jpark_fit"
+   }
+  ],
+  "tippy-toe-anchor-squat": [
+   {
+    "url": "https://www.instagram.com/reel/DBu0hRPy_Wg/",
+    "by": "darrenliufitness"
+   }
+  ],
+  "standing-forward-fold": [
+   {
+    "url": "https://www.instagram.com/reel/DSfmGnriXi5/",
+    "by": "tayroduncut_"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dc84Z7BCQRF/",
+    "by": "swankyfit"
+   }
+  ],
+  "walking-lunge": [
+   {
+    "url": "https://www.instagram.com/reel/DfxfBlOs9Q6/",
+    "by": "tomdouglasofficial"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   }
+  ],
+  "wall-tibialis-raises": [
+   {
+    "url": "https://www.instagram.com/reel/DLFcRvtuORh/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "arm-circles": [
+   {
+    "url": "https://www.instagram.com/reel/DQwvUjmCTAY/",
+    "by": "trevorsinstinct"
+   }
+  ],
+  "barbell-push-outs": [
+   {
+    "url": "https://www.instagram.com/reel/DcbT1Qmu1b7/",
+    "by": "jpark_fit"
+   }
+  ],
+  "kettlebell-halo": [
+   {
+    "url": "https://www.instagram.com/reel/DeSbjc0yGme/",
+    "by": "jessicamakanoa"
+   }
+  ],
+  "mcgregors": [
+   {
+    "url": "https://www.instagram.com/reel/DQwvUjmCTAY/",
+    "by": "trevorsinstinct"
+   }
+  ],
+  "pike-push-ups-feet-elevated": [
+   {
+    "url": "https://www.instagram.com/reel/DF-YHQhNdvr/",
+    "by": "michaeldean2.0"
+   }
+  ],
+  "plate-raises": [
+   {
+    "url": "https://www.instagram.com/reel/DF-YHQhNdvr/",
+    "by": "michaeldean2.0"
+   }
+  ],
+  "pseudo-planche-push-ups": [
+   {
+    "url": "https://www.instagram.com/reel/DF-YHQhNdvr/",
+    "by": "michaeldean2.0"
+   }
+  ],
+  "upright-row-wide-grip": [
+   {
+    "url": "https://www.instagram.com/reel/DF-YHQhNdvr/",
+    "by": "michaeldean2.0"
+   }
+  ],
+  "back-crackers": [
+   {
+    "url": "https://www.instagram.com/reel/DQwvUjmCTAY/",
+    "by": "trevorsinstinct"
+   }
+  ],
+  "seated-leg-lifts": [
+   {
+    "url": "https://www.instagram.com/reel/DBu0hRPy_Wg/",
+    "by": "darrenliufitness"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DclV7ELCf1a/",
+    "by": "theabigibson"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfZ7zUch67A/",
+    "by": "christina.hardway"
+   }
+  ],
+  "cossack-squat": [
+   {
+    "url": "https://www.instagram.com/reel/DLC2RpHOCSw/",
+    "by": "jasonandlaurenpak"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DBu0hRPy_Wg/",
+    "by": "darrenliufitness"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DQwvUjmCTAY/",
+    "by": "trevorsinstinct"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DeQkpJ-xNvW/",
+    "by": "djkim.yoga"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Df7bitlz7R_/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "lateral-squat": [
+   {
+    "url": "https://www.instagram.com/reel/DLC2RpHOCSw/",
+    "by": "jasonandlaurenpak"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DG0mskhxdC5/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "pogo-jumps": [
+   {
+    "url": "https://www.instagram.com/reel/DRcgJTQkQIc/",
+    "by": "zaidabedd"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Df7bitlz7R_/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "body-waves": [
+   {
+    "url": "https://www.instagram.com/reel/DQwvUjmCTAY/",
+    "by": "trevorsinstinct"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Df7bitlz7R_/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "thread-the-needle-flow": [
+   {
+    "url": "https://www.instagram.com/reel/Df7bitlz7R_/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "puppy-pose": [
+   {
+    "url": "https://www.instagram.com/reel/Dc84Z7BCQRF/",
+    "by": "swankyfit"
+   }
+  ],
+  "runners-stretch-lat-stretch": [
+   {
+    "url": "https://www.instagram.com/reel/Dc84Z7BCQRF/",
+    "by": "swankyfit"
+   }
+  ],
+  "swimmers": [
+   {
+    "url": "https://www.instagram.com/reel/DcjG_PfgISX/",
+    "by": "jpark_fit"
+   }
+  ],
+  "alt-toe-taps": [
+   {
+    "url": "https://www.instagram.com/reel/DhVovRjgBD1/",
+    "by": "turnbullfit"
+   }
+  ],
+  "half-kneeling-windmill": [
+   {
+    "url": "https://www.instagram.com/reel/DFNhyt_RLdn/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "hip-dips": [
+   {
+    "url": "https://www.instagram.com/reel/DhVovRjgBD1/",
+    "by": "turnbullfit"
+   }
+  ],
+  "inchworm": [
+   {
+    "url": "https://www.instagram.com/reel/DhVovRjgBD1/",
+    "by": "turnbullfit"
+   }
+  ],
+  "standing-windmill": [
+   {
+    "url": "https://www.instagram.com/reel/DFNhyt_RLdn/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "trunk-twists": [
+   {
+    "url": "https://www.instagram.com/reel/Df7bitlz7R_/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "supine-windshield-wipers": [
+   {
+    "url": "https://www.instagram.com/reel/DhVovRjgBD1/",
+    "by": "turnbullfit"
+   }
+  ],
+  "90-90-hold": [
+   {
+    "url": "https://www.instagram.com/reel/Df7bitlz7R_/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "figure-4": [
+   {
+    "url": "https://www.instagram.com/reel/Dc84Z7BCQRF/",
+    "by": "swankyfit"
+   }
+  ],
+  "hip-thrust-with-tricep-press": [
+   {
+    "url": "https://www.instagram.com/reel/DF_AjD6vQjb/",
+    "by": "naturaljackson"
+   }
+  ],
+  "lateral-step-ups": [
+   {
+    "url": "https://www.instagram.com/reel/Dc0jtU9Pecg/",
+    "by": "hironori_nakajima"
+   }
+  ],
+  "single-leg-glute-bridge": [
+   {
+    "url": "https://www.instagram.com/reel/DfZ7zUch67A/",
+    "by": "christina.hardway"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DgQeju-vOOd/",
+    "by": "christina.hardway"
+   }
+  ],
+  "supported-single-leg-stand": [
+   {
+    "url": "https://www.instagram.com/reel/DeJ9znosOPr/",
+    "by": "avaaxe"
+   }
+  ],
+  "single-leg-balance-foot-on-stool": [
+   {
+    "url": "https://www.instagram.com/reel/Dc0jtU9Pecg/",
+    "by": "hironori_nakajima"
+   }
+  ],
+  "tabletop-knee-lifts": [
+   {
+    "url": "https://www.instagram.com/reel/DeQkpJ-xNvW/",
+    "by": "djkim.yoga"
+   }
+  ],
+  "90-90-switch": [
+   {
+    "url": "https://www.instagram.com/reel/DgQeju-vOOd/",
+    "by": "christina.hardway"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DLC2RpHOCSw/",
+    "by": "jasonandlaurenpak"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DG0mskhxdC5/",
+    "by": "jasonandlaurenpak"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DeQkpJ-xNvW/",
+    "by": "djkim.yoga"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DFNhyt_RLdn/",
+    "by": "jasonandlaurenpak"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DhVovRjgBD1/",
+    "by": "turnbullfit"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Df7bitlz7R_/",
+    "by": "tayroduncut_"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DcjG_PfgISX/",
+    "by": "jpark_fit"
+   }
+  ],
+  "deep-squat-hold": [
+   {
+    "url": "https://www.instagram.com/reel/DfZ7zUch67A/",
+    "by": ""
+   },
+   {
+    "url": "https://www.instagram.com/reel/DgQeju-vOOd/",
+    "by": ""
+   },
+   {
+    "url": "https://www.instagram.com/reel/DeQkpJ-xNvW/",
+    "by": ""
+   },
+   {
+    "url": "https://www.instagram.com/reel/Df7bitlz7R_/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "deep-squat-knee-drives": [
+   {
+    "url": "https://www.instagram.com/reel/Dfla8sii0MR/",
+    "by": "no.mad.fitness"
+   }
+  ],
+  "deficit-hip-flexor-mobility": [
+   {
+    "url": "https://www.instagram.com/reel/DG0mskhxdC5/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "hip-flexor-extension": [
+   {
+    "url": "https://www.instagram.com/reel/Dc84Z7BCQRF/",
+    "by": "swankyfit"
+   }
+  ],
+  "half-kneeling-hip-flexor-rock": [
+   {
+    "url": "https://www.instagram.com/reel/DG0mskhxdC5/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "kneeling-90-90-hip-rotations": [
+   {
+    "url": "https://www.instagram.com/reel/DeJ9znosOPr/",
+    "by": "avaaxe"
+   }
+  ],
+  "kneeling-hip-flexor-stretch": [
+   {
+    "url": "https://www.instagram.com/reel/Dc0jtU9Pecg/",
+    "by": "hironori_nakajima"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dc84Z7BCQRF/",
+    "by": "swankyfit"
+   }
+  ],
+  "kneeling-leg-swings": [
+   {
+    "url": "https://www.instagram.com/reel/DclV7ELCf1a/",
+    "by": "theabigibson"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dc0jtU9Pecg/",
+    "by": "hironori_nakajima"
+   }
+  ],
+  "kneeling-lunge-thrusts": [
+   {
+    "url": "https://www.instagram.com/reel/DclV7ELCf1a/",
+    "by": "theabigibson"
+   }
+  ],
+  "loaded-squat-with-hip-internal-rotation": [
+   {
+    "url": "https://www.instagram.com/reel/DG0mskhxdC5/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "low-lunge-flow": [
+   {
+    "url": "https://www.instagram.com/reel/Dfla8sii0MR/",
+    "by": "no.mad.fitness"
+   }
+  ],
+  "low-lunge-to-half-split": [
+   {
+    "url": "https://www.instagram.com/reel/DeQkpJ-xNvW/",
+    "by": "djkim.yoga"
+   }
+  ],
+  "single-leg-balance-with-knee-drive": [
+   {
+    "url": "https://www.instagram.com/reel/Dc0jtU9Pecg/",
+    "by": "hironori_nakajima"
+   }
+  ],
+  "spiderman-lunge": [
+   {
+    "url": "https://www.instagram.com/reel/DG0mskhxdC5/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "spiderman-lunge-off-box": [
+   {
+    "url": "https://www.instagram.com/reel/DG0mskhxdC5/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "standing-knee-drives": [
+   {
+    "url": "https://www.instagram.com/reel/DeJ9znosOPr/",
+    "by": "avaaxe"
+   }
+  ],
+  "supported-squat-with-hip-internal-rotation": [
+   {
+    "url": "https://www.instagram.com/reel/DG0mskhxdC5/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "worlds-greatest-stretch": [
+   {
+    "url": "https://www.instagram.com/reel/Df7bitlz7R_/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "copenhagen-plank": [
+   {
+    "url": "https://www.instagram.com/reel/DeQkpJ-xNvW/",
+    "by": "djkim.yoga"
+   }
+  ],
+  "adductor-rocks": [
+   {
+    "url": "https://www.instagram.com/reel/DfZ7zUch67A/",
+    "by": "christina.hardway"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DgQeju-vOOd/",
+    "by": "christina.hardway"
+   }
+  ],
+  "ankle-dorsiflexion-plantar-flexion": [
+   {
+    "url": "https://www.instagram.com/reel/DeQkpJ-xNvW/",
+    "by": "djkim.yoga"
+   }
+  ],
+  "backward-walking": [
+   {
+    "url": "https://www.instagram.com/reel/DfWlkc2zSHW/",
+    "by": "will.atkinsonn"
+   }
+  ],
+  "banded-ankle-mobility": [
+   {
+    "url": "https://www.instagram.com/reel/Dfhm-d7oMws/",
+    "by": "soffvieh"
+   }
+  ],
+  "step-ups": [
+   {
+    "url": "https://www.instagram.com/reel/Dfla8sii0MR/",
+    "by": "no.mad.fitness"
+   }
+  ],
+  "butterfly-stretch": [
+   {
+    "url": "https://www.instagram.com/reel/Dc84Z7BCQRF/",
+    "by": "swankyfit"
+   }
+  ],
+  "bodyweight-squat": [
+   {
+    "url": "https://www.instagram.com/reel/DeJ9znosOPr/",
+    "by": "avaaxe"
+   }
+  ],
+  "elephant-walks": [
+   {
+    "url": "https://www.instagram.com/reel/Df7bitlz7R_/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "hamstring-extensions": [
+   {
+    "url": "https://www.instagram.com/reel/Dc84Z7BCQRF/",
+    "by": "swankyfit"
+   }
+  ],
+  "wall-hamstring-stretch": [
+   {
+    "url": "https://www.instagram.com/reel/Dc84Z7BCQRF/",
+    "by": "swankyfit"
+   }
+  ],
+  "head-to-knee-pose": [
+   {
+    "url": "https://www.instagram.com/reel/Dc84Z7BCQRF/",
+    "by": "swankyfit"
+   }
+  ],
+  "kneeling-ankle-mobs": [
+   {
+    "url": "https://www.instagram.com/reel/DFNhyt_RLdn/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "kneeling-quad-stretch": [
+   {
+    "url": "https://www.instagram.com/reel/Dc0jtU9Pecg/",
+    "by": "hironori_nakajima"
+   }
+  ],
+  "kneeling-toe-stretch": [
+   {
+    "url": "https://www.instagram.com/reel/Dfhm-d7oMws/",
+    "by": "soffvieh"
+   }
+  ],
+  "lacrosse-ball-foot-roll": [
+   {
+    "url": "https://www.instagram.com/reel/DcjG_PfgISX/",
+    "by": "jpark_fit"
+   }
+  ],
+  "open-half-kneel-adductor-mobs": [
+   {
+    "url": "https://www.instagram.com/reel/DFNhyt_RLdn/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "seated-straddle-stretch": [
+   {
+    "url": "https://www.instagram.com/reel/Df7bitlz7R_/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "single-leg-box-squat": [
+   {
+    "url": "https://www.instagram.com/reel/Dc0jtU9Pecg/",
+    "by": "hironori_nakajima"
+   }
+  ],
+  "standing-quad-stretch": [
+   {
+    "url": "https://www.instagram.com/reel/Dc84Z7BCQRF/",
+    "by": "swankyfit"
+   }
+  ],
+  "seated-forward-fold": [
+   {
+    "url": "https://www.instagram.com/reel/DeJ9znosOPr/",
+    "by": "avaaxe"
+   }
+  ],
+  "side-to-side-squat": [
+   {
+    "url": "https://www.instagram.com/reel/DclV7ELCf1a/",
+    "by": "theabigibson"
+   }
+  ],
+  "split-stance-adductor-mobility": [
+   {
+    "url": "https://www.instagram.com/reel/DG0mskhxdC5/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "bench-hamstring-stretch": [
+   {
+    "url": "https://www.instagram.com/reel/Dc0jtU9Pecg/",
+    "by": "hironori_nakajima"
+   }
+  ],
+  "side-lunge": [
+   {
+    "url": "https://www.instagram.com/reel/DFNhyt_RLdn/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "strides": [
+   {
+    "url": "https://www.instagram.com/reel/DfWlkc2zSHW/",
+    "by": "will.atkinsonn"
+   }
+  ],
+  "suspension-trainer-lean-back": [
+   {
+    "url": "https://www.instagram.com/reel/Dfla8sii0MR/",
+    "by": "no.mad.fitness"
+   }
+  ],
+  "tabletop-groin-rocks": [
+   {
+    "url": "https://www.instagram.com/reel/DeQkpJ-xNvW/",
+    "by": "djkim.yoga"
+   }
+  ],
+  "toe-curls": [
+   {
+    "url": "https://www.instagram.com/reel/Dfhm-d7oMws/",
+    "by": "soffvieh"
+   }
+  ],
+  "weighted-kneeling-lunges": [
+   {
+    "url": "https://www.instagram.com/reel/DclV7ELCf1a/",
+    "by": "theabigibson"
+   }
+  ],
+  "crab-reaches": [
+   {
+    "url": "https://www.instagram.com/reel/DhVovRjgBD1/",
+    "by": "turnbullfit"
+   }
+  ],
+  "shoulder-dislocations": [
+   {
+    "url": "https://www.instagram.com/reel/Df7bitlz7R_/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "torso-twists": [
+   {
+    "url": "https://www.instagram.com/reel/Df7bitlz7R_/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "cat-cow": [
+   {
+    "url": "https://www.instagram.com/reel/Df7bitlz7R_/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "childs-pose-to-cobra": [
+   {
+    "url": "https://www.instagram.com/reel/DeQkpJ-xNvW/",
+    "by": "djkim.yoga"
+   }
+  ],
+  "cobra-with-twists": [
+   {
+    "url": "https://www.instagram.com/reel/DeQkpJ-xNvW/",
+    "by": "djkim.yoga"
+   }
+  ],
+  "heel-sit-t-spine-rotations": [
+   {
+    "url": "https://www.instagram.com/reel/DFNhyt_RLdn/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "low-box-seated-t-spine-rotations": [
+   {
+    "url": "https://www.instagram.com/reel/DFNhyt_RLdn/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "scorpions": [
+   {
+    "url": "https://www.instagram.com/reel/DhVovRjgBD1/",
+    "by": "turnbullfit"
+   }
+  ],
+  "seated-spinal-twist": [
+   {
+    "url": "https://www.instagram.com/reel/Dc84Z7BCQRF/",
+    "by": "swankyfit"
+   }
+  ],
+  "thoracic-rotations": [
+   {
+    "url": "https://www.instagram.com/reel/Df7bitlz7R_/",
+    "by": "tayroduncut_"
+   }
+  ],
+  "incline-bench-medicine-ball-crunch": [
+   {
+    "url": "https://www.instagram.com/p/DhYcKlgmfxV/?img_index=2",
+    "by": "protein.papi_"
+   }
+  ],
+  "hyperextension-bench-dumbbell-rotation": [
+   {
+    "url": "https://www.instagram.com/p/DhYcKlgmfxV/?img_index=3",
+    "by": "protein.papi_"
+   }
+  ],
+  "kneeling-dumbbell-side-bend": [
+   {
+    "url": "https://www.instagram.com/p/DhYcKlgmfxV/?img_index=4",
+    "by": "protein.papi_"
+   }
+  ],
+  "weighted-back-extension": [
+   {
+    "url": "https://www.instagram.com/p/DhYcKlgmfxV/?img_index=5",
+    "by": "protein.papi_"
+   }
+  ],
+  "cable-rotation": [
+   {
+    "url": "https://www.instagram.com/p/DhYcKlgmfxV/",
+    "by": "protein.papi_",
+    "mention": true
+   }
+  ],
+  "landmine-rotation": [
+   {
+    "url": "https://www.instagram.com/p/DhYcKlgmfxV/",
+    "by": "protein.papi_",
+    "mention": true
+   }
+  ],
+  "bicep-curl": [
+   {
+    "url": "https://www.instagram.com/reel/DfxfBlOs9Q6/",
+    "by": "tomdouglasofficial"
+   }
+  ],
+  "hammer-curl": [
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DhVZMjLzDR4/",
+    "by": "buffoguy"
+   }
+  ],
+  "db-skull-crusher": [
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   }
+  ],
+  "dips": [
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DEfksMIOS-X/",
+    "by": "aaronmartin.fit"
+   }
+  ],
+  "ez-bar-curl": [
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   }
+  ],
+  "incline-db-curl": [
+   {
+    "url": "https://www.instagram.com/reel/DhVZMjLzDR4/",
+    "by": "buffoguy"
+   }
+  ],
+  "dumbbell-tricep-extension": [
+   {
+    "url": "https://www.instagram.com/reel/DfxfBlOs9Q6/",
+    "by": "tomdouglasofficial"
+   }
+  ],
+  "back-extension": [
+   {
+    "url": "https://www.instagram.com/reel/DgP4pbzx17n/",
+    "by": "kentstrength"
+   }
+  ],
+  "barbell-row": [
+   {
+    "url": "https://www.instagram.com/reel/DhVZMjLzDR4/",
+    "by": "buffoguy"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfxfBlOs9Q6/",
+    "by": "tomdouglasofficial"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   },
+   {
+    "url": "https://www.instagram.com/p/DhYcKlgmfxV/?img_index=6",
+    "by": "protein.papi_"
+   }
+  ],
+  "chest-supported-db-row": [
+   {
+    "url": "https://www.instagram.com/reel/DhVZMjLzDR4/",
+    "by": "buffoguy"
+   }
+  ],
+  "seated-cable-row": [
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfxfBlOs9Q6/",
+    "by": "tomdouglasofficial"
+   }
+  ],
+  "lat-pulldown": [
+   {
+    "url": "https://www.instagram.com/reel/DfxfBlOs9Q6/",
+    "by": "tomdouglasofficial"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   }
+  ],
+  "pull-up": [
+   {
+    "url": "https://www.instagram.com/reel/DhVZMjLzDR4/",
+    "by": "buffoguy"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Df2JCYtI5vf/",
+    "by": "highperformance"
+   }
+  ],
+  "straight-arm-pulldown": [
+   {
+    "url": "https://www.instagram.com/reel/DhVZMjLzDR4/",
+    "by": "buffoguy"
+   }
+  ],
+  "bench-press": [
+   {
+    "url": "https://www.instagram.com/reel/DfxfBlOs9Q6/",
+    "by": "tomdouglasofficial"
+   }
+  ],
+  "db-bench-press": [
+   {
+    "url": "https://www.instagram.com/reel/DfxfBlOs9Q6/",
+    "by": "tomdouglasofficial"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   }
+  ],
+  "incline-bench-press": [
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   }
+  ],
+  "incline-db-press": [
+   {
+    "url": "https://www.instagram.com/reel/DfxfBlOs9Q6/",
+    "by": "tomdouglasofficial"
+   }
+  ],
+  "cable-fly": [
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   }
+  ],
+  "bicycle-crunch": [
+   {
+    "url": "https://www.instagram.com/reel/Dc_lnQaBA88/",
+    "by": "bossyourgame"
+   }
+  ],
+  "hanging-knee-raise": [
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   }
+  ],
+  "lying-leg-raise": [
+   {
+    "url": "https://www.instagram.com/reel/DT0pZ1QkTyt/",
+    "by": "austingreto"
+   }
+  ],
+  "plank": [
+   {
+    "url": "https://www.instagram.com/reel/DfxfBlOs9Q6/",
+    "by": "tomdouglasofficial"
+   }
+  ],
+  "russian-twist": [
+   {
+    "url": "https://www.instagram.com/reel/Dc_lnQaBA88/",
+    "by": "bossyourgame"
+   }
+  ],
+  "hip-thrust": [
+   {
+    "url": "https://www.instagram.com/p/DdZnQgCmS3X/",
+    "by": "protein.papi_"
+   }
+  ],
+  "bulgarian-split-squat": [
+   {
+    "url": "https://www.instagram.com/reel/DdlbMoZKfK9/",
+    "by": "grapefitt"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfZ7zUch67A/",
+    "by": "christina.hardway"
+   }
+  ],
+  "romanian-deadlift": [
+   {
+    "url": "https://www.instagram.com/reel/DBu0hRPy_Wg/",
+    "by": "darrenliufitness"
+   },
+   {
+    "url": "https://www.instagram.com/p/DdZnQgCmS3X/",
+    "by": "protein.papi_"
+   }
+  ],
+  "deadlift": [
+   {
+    "url": "https://www.instagram.com/reel/DfxfBlOs9Q6/",
+    "by": "tomdouglasofficial"
+   },
+   {
+    "url": "https://www.instagram.com/p/DctK_bFEa-z/",
+    "by": "andrecrews"
+   }
+  ],
+  "dumbbell-split-squat": [
+   {
+    "url": "https://www.instagram.com/p/DdWwYNXlYUK/",
+    "by": "gsmityy"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DBu0hRPy_Wg/",
+    "by": "darrenliufitness"
+   }
+  ],
+  "leg-press": [
+   {
+    "url": "https://www.instagram.com/reel/DfxfBlOs9Q6/",
+    "by": "tomdouglasofficial"
+   }
+  ],
+  "leg-curl": [
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   }
+  ],
+  "leg-extension": [
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   },
+   {
+    "url": "https://www.instagram.com/p/DdWwYNXlYUK/",
+    "by": "gsmityy"
+   }
+  ],
+  "side-lying-hip-adduction": [
+   {
+    "url": "https://www.instagram.com/reel/DYfIUGDxVsc/",
+    "by": "jasonandlaurenpak"
+   }
+  ],
+  "smith-machine-squat": [
+   {
+    "url": "https://www.instagram.com/reel/DBu0hRPy_Wg/",
+    "by": "darrenliufitness"
+   }
+  ],
+  "squat": [
+   {
+    "url": "https://www.instagram.com/reel/DfxfBlOs9Q6/",
+    "by": "tomdouglasofficial"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Df2JCYtI5vf/",
+    "by": "highperformance"
+   }
+  ],
+  "hex-bar-deadlift": [
+   {
+    "url": "https://www.instagram.com/reel/DgQGQkEhQxK/",
+    "by": "tailoredfit"
+   },
+   {
+    "url": "https://www.instagram.com/p/DhYcKlgmfxV/?img_index=7",
+    "by": "protein.papi_"
+   }
+  ],
+  "dumbbell-reverse-fly": [
+   {
+    "url": "https://www.instagram.com/reel/DF-YHQhNdvr/",
+    "by": "michaeldean2.0"
+   }
+  ],
+  "cable-lateral-raise": [
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   }
+  ],
+  "dumbbell-shoulder-press": [
+   {
+    "url": "https://www.instagram.com/reel/DfxfBlOs9Q6/",
+    "by": "tomdouglasofficial"
+   }
+  ],
+  "lateral-raise": [
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DF-YHQhNdvr/",
+    "by": "michaeldean2.0"
+   }
+  ],
+  "face-pull": [
+   {
+    "url": "https://www.instagram.com/reel/DhVZMjLzDR4/",
+    "by": "buffoguy"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfxfBlOs9Q6/",
+    "by": "tomdouglasofficial"
+   }
+  ],
+  "ohp": [
+   {
+    "url": "https://www.instagram.com/reel/Dear9HUKsE2/",
+    "by": "coachkyle"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DfxfBlOs9Q6/",
+    "by": "tomdouglasofficial"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DF-YHQhNdvr/",
+    "by": "michaeldean2.0"
+   }
+  ],
+  "machine-reverse-fly": [
+   {
+    "url": "https://www.instagram.com/reel/DF-YHQhNdvr/",
+    "by": "michaeldean2.0"
+   }
+  ],
+  "arnold-press": [
+   {
+    "url": "https://www.instagram.com/reel/DF-YHQhNdvr/",
+    "by": "michaeldean2.0"
+   }
+  ],
+  "standing-calf-raise": [
+   {
+    "url": "https://www.instagram.com/reel/DfxfBlOs9Q6/",
+    "by": "tomdouglasofficial"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DChGtpAxut-/",
+    "by": "jasonandlaurenpak"
+   },
+   {
+    "url": "https://www.instagram.com/reel/Dfhm-d7oMws/",
+    "by": "soffvieh"
+   },
+   {
+    "url": "https://www.instagram.com/reel/DeJ9znosOPr/",
+    "by": "avaaxe"
+   }
+  ]
+ }
+}
