@@ -64,7 +64,7 @@ const still = (e: Shown) => stills.includes(e.pic!);
 const src = (e: Shown, n: number) => `./exercises/${e.pic}-${n}.webp`;
 function demo(e: Shown) {
   if (!e.pic) return `<span class="demo none">${REELS[e.id][0].mention ? 'No demo yet' : 'Video on Instagram'}</span>`;
-  return `<span class="demo${still(e) ? '' : ' moves'}"><img src="${src(e, 1)}" alt="" width="512" height="512">${still(e) ? '' : `<img src="${src(e, 2)}" alt="" width="512" height="512">`}</span>`;
+  return `<span class="demo${still(e) ? '' : ' loops'}"><img src="${src(e, 1)}" alt="" width="512" height="512">${still(e) ? '' : `<img src="${src(e, 2)}" alt="" width="512" height="512">`}</span>`;
 }
 const blank = (e: Shown) => `<span class="blank">${REELS[e.id][0].mention ? 'No demo' : 'Reel'}</span>`;
 function reels(e: Shown, all = false) {
