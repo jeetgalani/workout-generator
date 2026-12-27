@@ -22,7 +22,7 @@ app.innerHTML = `
   <section class="picker" aria-label="Choose muscles">
     <div class="figures" id="pick-body"></div>
     <div>
-      <fieldset class="mobility" id="mobility"><legend>Mobility</legend><p class="hint">Drills, stretches and balance work to move more freely. Choose areas for a routine on its own, or add them to a workout below.</p></fieldset>
+      <div class="choices mobility" id="mobility" role="group" aria-labelledby="name-mobility"><h3 id="name-mobility">Mobility</h3><p class="hint">Drills, stretches and balance work to move more freely. Choose areas for a routine on its own, or add them to a workout below.</p></div>
       <p class="hint">Choose “All” for a whole group. Add a specific muscle to give it extra work, or choose it alone to train only that.</p>
       <div class="groups" id="groups"></div>
     </div>
@@ -62,7 +62,7 @@ function drawPicker() {
   app.querySelectorAll<HTMLButtonElement>('button[data-muscle]').forEach((b) => b.setAttribute('aria-pressed', String(muscles.has(b.dataset.muscle as MuscleId))));
 }
 $('#mobility').insertAdjacentHTML('beforeend', `<button class="chip" data-area="all" aria-label="Full-body mobility">Full body</button>${AREA_IDS.map((a) => `<button class="chip" data-area="${a}" aria-label="${AREAS[a].name} mobility">${AREAS[a].name}</button>`).join('')}`);
-$('#groups').innerHTML = GROUP_IDS.map((g) => `<fieldset><legend>${GROUPS[g]}</legend><button class="chip" data-group="${g}" aria-label="All ${GROUPS[g].toLowerCase()}">All</button>${musclesIn(g).map((m) => `<button class="chip" data-muscle="${m}" aria-label="${MUSCLES[m].name}">${MUSCLES[m].short}</button>`).join('')}</fieldset>`).join('');
+$('#groups').innerHTML = GROUP_IDS.map((g) => `<div class="choices" role="group" aria-labelledby="name-${g}"><h3 id="name-${g}">${GROUPS[g]}</h3><button class="chip" data-group="${g}" aria-label="All ${GROUPS[g].toLowerCase()}">All</button>${musclesIn(g).map((m) => `<button class="chip" data-muscle="${m}" aria-label="${MUSCLES[m].name}">${MUSCLES[m].short}</button>`).join('')}</div>`).join('');
 
 type Shown = Exercise | Move;
 const MOVE = new Map(MOVES.map((m) => [m.id, m]));

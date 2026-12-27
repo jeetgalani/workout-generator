@@ -17,7 +17,7 @@
 [hidden] { display: none !important; }
 body { margin: 0; -webkit-text-size-adjust: 100%; }
 #app { max-width: 76rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
-h1, h2, h3, h4, p, ul, figure, fieldset { margin: 0; padding: 0; border: 0; }
+h1, h2, h3, h4, p, ul, figure { margin: 0; padding: 0; border: 0; }
 h1, h2 { font-stretch: 122%; font-weight: 800; line-height: 1.04; letter-spacing: -.015em; text-wrap: balance; }
 h1 { font-size: clamp(2.1rem, 7.5vw, 4rem); max-width: 14ch; }
 h2 { font-size: clamp(1.6rem, 5vw, 2.4rem); }
@@ -49,12 +49,13 @@ figcaption { font-size: .875rem; color: var(--soft); }
 
 .hint { color: var(--soft); max-width: 40rem; }
 .groups { display: grid; margin-top: .75rem; }
-fieldset { display: flex; flex-wrap: wrap; gap: .4rem; padding: .7rem 0 .9rem; border-top: 1px solid var(--line); min-width: 0; align-content: flex-start; }
-legend { float: left; width: 100%; padding: 0; font-weight: 700; }
+/* Plain groups, not fieldsets: Safari always draws a legend across the box's top edge. */
+.choices { display: flex; flex-wrap: wrap; gap: .4rem; padding: .7rem 0 .9rem; border-top: 1px solid var(--line); min-width: 0; align-content: flex-start; }
+.choices h3 { width: 100%; font-size: 1rem; font-weight: 700; line-height: 1.5; }
 .chip { font-weight: 500; padding: .3rem .8rem; border-color: var(--line); }
 .chip[aria-pressed='true'] { background: var(--yellow); border-color: var(--ink); font-weight: 700; }
 
-.mobility { background: var(--panel); border: 0; padding: 1rem; margin-bottom: 1.25rem; }
+.choices.mobility { background: var(--panel); border: 0; padding: 1rem; margin-bottom: 1.25rem; }
 .mobility .hint { width: 100%; margin-bottom: .35rem; }
 .mobility .chip[aria-pressed='true'] { background: var(--move); }
 
