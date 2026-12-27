@@ -3,7 +3,8 @@ import svgpath from 'svgpath';
 import { describe as suite, expect, it } from 'vitest';
 import { GROUP_IDS, MUSCLE_IDS, MUSCLES, type GroupId, type MuscleId } from '../src/muscles';
 import { EXERCISES, KINDS, MOVES, PATTERNS, REELS, type PatternId } from '../src/exercises';
-import { arrange, generate, MAX_CREDITS, MAX_SETS, nearBestPlans, swap, swapsFor, targetsFor, type Request, type Workout } from '../src/engine';
+import { arrange, describe as title, generate, restore, MAX_CREDITS, MAX_SETS, nearBestPlans, swap, swapsFor, targetsFor, type Request, type Workout } from '../src/engine';
+import { AREA_IDS, family, MOBILITY, reaches, videoFor, type AreaId } from '../src/mobility';
 import body from '../src/body.json';
 import stills from '../src/stills.json';
 
@@ -172,5 +173,71 @@ suite('consistent but varied', () => {
       const w = swap(r.workout, i.exercise.id, e.id), c = creditsOf(w.items);
       for (const [m, t] of Object.entries(w.need.credits)) expect(c[m] ?? 0).toBeGreaterThanOrEqual(t);
     }
+  });
+});
+
+suite('mobility', () => {
+  const routine = (mobility: AreaId[], history: string[][] = []) => {
+    const r = generate({ groups: [], muscles: [], mobility }, history); if (!r.ok) throw new Error('no routine');
+    return r.workout.mobility;
+  };
+  const check = (areas: AreaId[], moves: ReturnType<typeof routine>) => {
+    for (const a of areas) expect(moves.some((m) => reaches(m, a)), `${areas}: covers ${a}`).toBe(true);
+    for (const m of moves) expect(areas.some((a) => reaches(m, a)), `${m.id} is relevant`).toBe(true);
+    expect(new Set(moves.map(family)).size, 'no near-duplicates').toBe(moves.length);
+    const kinds = moves.map((m) => m.role === 'warm');
+    expect(kinds.lastIndexOf(true), 'drills come before holds').toBeLessThan(kinds.includes(false) ? kinds.indexOf(false) : moves.length);
+    expect(kinds.includes(false) && kinds.includes(true), 'mixes drills and holds').toBe(true);
+  };
+  it.each(AREA_IDS)('%s: ten routines are complete and change', (a) => {
+    let history: string[][] = [];
+    for (let i = 0; i < 10; i++) {
+      const moves = routine([a], history), ids = moves.map((m) => m.id).sort();
+      check([a], moves); expect(moves.length).toBe(5);
+      if (history[0]) expect(ids.join()).not.toBe(history[0].join());
+      history = [ids, ...history].slice(0, 8);
+    }
+  });
+  it('covers every area in any mix, up to the full body', () => {
+    for (let n = 1; n < 1 << AREA_IDS.length; n++) {
+      const areas = AREA_IDS.filter((_, i) => n & (1 << i)); check(areas, routine(areas));
+    }
+    for (let i = 0; i < 300; i++) expect(routine([...AREA_IDS]).length).toBe(10);
+    for (let i = 0; i < 300; i++) check([...AREA_IDS], routine([...AREA_IDS]));
+  }, 60000);
+  it('adds to a workout without repeating moves or changing the lifting', () => {
+    for (let i = 0; i < 20; i++) {
+      const r = run({ groups: ['legs'], muscles: [], mobility: ['hip_flexors', 'hamstrings'] }); if (!r.ok) throw new Error('no plan');
+      const all = [...r.workout.warmup, ...r.workout.stretches, ...r.workout.mobility].map((m) => m.id);
+      expect(r.workout.mobility.length).toBe(6); expect(new Set(all).size).toBe(all.length);
+    }
+  });
+  it('is kept on every day of a split and in a restored workout', () => {
+    const s = generate({ groups: [...GROUP_IDS], muscles: [], mobility: ['chest'] }); if (s.ok) throw new Error('expected a split');
+    expect(s.split.every((d) => d.mobility?.join() === 'chest')).toBe(true);
+    const req = { groups: [], muscles: [], mobility: ['quads'] as AreaId[] }, moves = routine(['quads']);
+    expect(restore(req, [], [], moves.map((m) => m.id))?.mobility).toEqual(moves);
+    expect(restore(req, [], [], ['gone'])).toBeNull();
+  });
+  it('includes balance work, one single-leg balance at most', () => {
+    const balance = ['supported-single-leg-stand', 'single-leg-balance-foot-on-stool', 'single-leg-balance-with-knee-drive', 'ankle-stabilisation'];
+    const seen = new Set<string>(); let history: string[][] = [];
+    for (let i = 0; i < 60; i++) for (const a of ['glutes', 'hip_flexors', 'ankles'] as AreaId[]) {
+      const moves = routine([a], history), ids = moves.map((m) => m.id);
+      check([a], moves); history = [ids, ...history].slice(0, 8); ids.forEach((x) => seen.add(x));
+      expect(ids.filter((x) => balance.slice(0, 3).includes(x)).length).toBeLessThanOrEqual(1);
+      expect(moves.some((m) => m.role === 'cool'), 'still has a stretch').toBe(true);
+    }
+    expect(balance.filter((x) => !seen.has(x))).toEqual([]);
+    for (let i = 0; i < 200; i++) expect(routine([...AREA_IDS]).some((m) => balance.includes(m.id)), 'full body has balance').toBe(true);
+  });
+  it('names routines clearly', () => {
+    expect(title({ groups: [], muscles: [], mobility: ['quads', 'chest'] })).toBe('Mobility for chest and quads');
+    expect(title({ groups: ['back'], muscles: [], mobility: [...AREA_IDS] })).toBe('Back, plus full-body mobility');
+  });
+  it('has a video or a reel link for every move', () => {
+    for (const m of MOBILITY) expect(REELS[m.id]?.length, m.id).toBeGreaterThan(0);
+    for (const m of MOBILITY) if (videoFor(m.id)) expect(videoFor(m.id)!.embed).toMatch(/^https:\/\/www\.instagram\.com\/(reel|p)\/[\w-]+\/embed\/$/);
+    expect(MOBILITY.filter((m) => videoFor(m.id)).length).toBeGreaterThan(MOBILITY.length / 2);
   });
 });

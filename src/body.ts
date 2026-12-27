@@ -3,7 +3,7 @@ import { MUSCLES, type MuscleId } from './muscles';
 
 type View = 'front' | 'back';
 interface Part { d: string; m: MuscleId; clip?: number[] }
-export type Shade = 'main' | 'some';
+export type Shade = 'main' | 'some' | 'move';
 const BOX: Record<View, string> = { front: '40 84 644 1262', back: '764 84 644 1262' };
 let uid = 0;
 

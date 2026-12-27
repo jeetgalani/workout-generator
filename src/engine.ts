@@ -1,4 +1,5 @@
 import { GROUP_IDS, GROUPS, MUSCLES, MUSCLE_IDS, musclesIn, type GroupId, type MuscleId } from './muscles';
+import { AREA_IDS, AREAS as MOBILITY_AREAS, MOBILITY, pickMobility, type AreaId } from './mobility';
 import { EXERCISE, KINDS, MOVES, PATTERNS, PATTERN_IDS, exercisesIn, type Exercise, type Move, type PatternId } from './exercises';
 
 export const MAX_SETS = 20; // about an hour
@@ -9,14 +10,14 @@ const NAMED_TARGET = 5;
 /** Plans within 5% of the best, or close to it for short workouts, count as equally good. */
 const NEAR_BEST = 0.05, NEAR_SETS = 1.7;
 
-export interface Request { groups: GroupId[]; muscles: MuscleId[] }
+export interface Request { groups: GroupId[]; muscles: MuscleId[]; mobility?: AreaId[] }
 export type Credits = Partial<Record<MuscleId, number>>;
 type PatternPlan = Partial<Record<PatternId, number>>;
 /** What a workout must deliver: credits per muscle, plus a minimum number of direct sets. */
 export interface Need { credits: Credits; direct: Credits }
 export interface Item { exercise: Exercise; sets: number; group: GroupId }
 export interface Workout {
-  request: Request; items: Item[]; warmup: Move[]; stretches: Move[]; credits: Credits; need: Need;
+  request: Request; items: Item[]; warmup: Move[]; stretches: Move[]; mobility: Move[]; credits: Credits; need: Need;
   totalSets: number; minutes: number; trimmed: boolean;
 }
 export type Result = { ok: true; workout: Workout } | { ok: false; split: Request[] };
@@ -234,7 +235,7 @@ export function arrange(items: Chosen[], named: MuscleId[] = []): Chosen[] {
   return [...heavy, ...spread(sorted.filter((i) => tier(i) > 0), heavy[heavy.length - 1], early)];
 }
 
-function assemble(req: Request, chosen: { exercise: Exercise; sets: number }[], need: Need, trimmed: boolean, moves: { warmup: Move[]; stretches: Move[] }): Workout {
+function assemble(req: Request, chosen: { exercise: Exercise; sets: number }[], need: Need, trimmed: boolean, moves: Pick<Workout, 'warmup' | 'stretches' | 'mobility'>): Workout {
   const items = arrange(chosen.map((c) => ({ ...c, group: tableGroup(c.exercise.pattern, need.credits) })), req.muscles);
   const plan: PatternPlan = {};
   for (const c of chosen) plan[c.exercise.pattern] = c.sets;
@@ -243,12 +244,12 @@ function assemble(req: Request, chosen: { exercise: Exercise; sets: number }[], 
 }
 
 /** Pick a few warm-ups or stretches that cover the hardest-worked muscles, avoiding recent ones. */
-function pickMoves(roles: Move['role'][], work: Credits, count: number, history: string[][], random: () => number): Move[] {
+function pickMoves(roles: Move['role'][], work: Credits, count: number, history: string[][], random: () => number, skip: Move[] = []): Move[] {
   const left = { ...work }, out: Move[] = [];
   while (out.length < count) {
     let best: Move | undefined, bestScore = 0;
     for (const m of MOVES) {
-      if (!roles.includes(m.role) || out.includes(m)) continue;
+      if (!roles.includes(m.role) || out.includes(m) || skip.includes(m)) continue;
       const covers = m.muscles.reduce((s, x) => s + (left[x] ?? 0), 0);
       const score = covers / (1 + staleness(m.id, history)) * (m.pic ? 1.15 : 1) * (0.85 + 0.3 * random());
       if (score > bestScore) { bestScore = score; best = m; }
@@ -282,8 +283,12 @@ function solve(req: Request): { plans: PatternPlan[]; need: Need; trimmed: boole
 }
 
 export function generate(req: Request, history: string[][] = [], random: () => number = Math.random): Result {
+  const areas = req.mobility ?? [];
+  const mobility = pickMobility(areas, (id) => staleness(id, history), random);
+  if (isEmpty(req)) return { ok: true, workout: mobilityOnly(req, mobility) };
   const solved = solve(req);
-  if (!solved) return { ok: false, split: suggestSplit(req) };
+  // Each day of a split gets its own mobility routine.
+  if (!solved) return { ok: false, split: suggestSplit(req).map((d) => (areas.length ? { ...d, mobility: areas } : d)) };
   let best: { exercise: Exercise; sets: number }[] = [], bestScore = Infinity;
   for (const plan of solved.plans) {
     let score = 0;
@@ -298,9 +303,12 @@ export function generate(req: Request, history: string[][] = [], random: () => n
   // Match warm-ups and stretches to the muscles trained directly.
   const work: Credits = {};
   for (const b of best) for (const m of keys(PATTERNS[b.exercise.pattern].credit)) if (PATTERNS[b.exercise.pattern].credit[m] === 1) work[m] = (work[m] ?? 0) + b.sets;
-  const moves = { warmup: pickMoves(['warm', 'hold'], work, 3, history, random), stretches: pickMoves(['cool'], work, 3, history, random) };
+  const moves = { mobility, warmup: pickMoves(['warm', 'hold'], work, 3, history, random, mobility), stretches: pickMoves(['cool'], work, 3, history, random, mobility) };
   return { ok: true, workout: assemble(req, best, solved.need, solved.trimmed, moves) };
 }
+
+const mobilityOnly = (request: Request, mobility: Move[]): Workout =>
+  ({ request, items: [], warmup: [], stretches: [], mobility, credits: {}, need: { credits: {}, direct: {} }, totalSets: 0, minutes: 0, trimmed: false });
 
 /** Replacements that train the same muscles, or that still reach every target. */
 export function swapsFor(w: Workout, id: string): Exercise[] {
@@ -316,15 +324,17 @@ export function swapsFor(w: Workout, id: string): Exercise[] {
 }
 
 export function swap(w: Workout, id: string, to: string): Workout {
-  return assemble(w.request, w.items.map((i) => ({ exercise: i.exercise.id === id ? EXERCISE.get(to)! : i.exercise, sets: i.sets })), w.need, w.trimmed, { warmup: w.warmup, stretches: w.stretches });
+  return assemble(w.request, w.items.map((i) => ({ exercise: i.exercise.id === id ? EXERCISE.get(to)! : i.exercise, sets: i.sets })), w.need, w.trimmed, { warmup: w.warmup, stretches: w.stretches, mobility: w.mobility });
 }
 
 /** Rebuild a kept workout from its saved exercise ids. Returns null if one no longer exists. */
-export function restore(req: Request, saved: { id: string; sets: number }[], moveIds: string[] = []): Workout | null {
+export function restore(req: Request, saved: { id: string; sets: number }[], moveIds: string[] = [], mobilityIds: string[] = []): Workout | null {
+  const mobility = mobilityIds.flatMap((id) => MOBILITY.find((m) => m.id === id) ?? []);
+  if (isEmpty(req)) return mobility.length ? mobilityOnly(req, mobility) : null;
   const solved = solve(req);
   if (!solved || saved.some((s) => !EXERCISE.has(s.id))) return null;
   return assemble(req, saved.map((s) => ({ exercise: EXERCISE.get(s.id)!, sets: s.sets })), solved.need, solved.trimmed, {
-    warmup: MOVES.filter((m) => moveIds.includes(m.id) && m.role !== 'cool'), stretches: MOVES.filter((m) => moveIds.includes(m.id) && m.role === 'cool'),
+    mobility, warmup: MOVES.filter((m) => moveIds.includes(m.id) && m.role !== 'cool'), stretches: MOVES.filter((m) => moveIds.includes(m.id) && m.role === 'cool'),
   });
 }
 
@@ -364,7 +374,11 @@ export function describe(req: Request): string {
     return GROUPS[g] + (focus.length ? ` (extra ${list(focus)})` : '');
   });
   for (const m of req.muscles) if (!req.groups.includes(MUSCLES[m].group)) names.push(MUSCLES[m].name.replace(/ \(.*\)/, ''));
-  return list(names.map((n, i) => (i ? n[0].toLowerCase() + n.slice(1) : n)));
+  const strength = list(names.map((n, i) => (i ? n[0].toLowerCase() + n.slice(1) : n)));
+  const areas = AREA_IDS.filter((a) => req.mobility?.includes(a));
+  if (!areas.length) return strength;
+  const mobility = areas.length === AREA_IDS.length ? 'Full-body mobility' : `Mobility for ${list(areas.map((a) => MOBILITY_AREAS[a].name.toLowerCase()))}`;
+  return strength ? `${strength}, plus ${mobility[0].toLowerCase()}${mobility.slice(1)}` : mobility;
 }
 export function list(a: string[]) {
   return a.length < 2 ? a.join('') : a.slice(0, -1).join(', ') + ' and ' + a[a.length - 1];

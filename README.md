@@ -34,6 +34,13 @@ To undo a bad release, revert the commit and push.
 
 The credits, targets and rep ranges are design choices informed by ACSM's 2026 guidance (about 10 weekly sets per muscle group) and research on sets per session. They are not a medical or coaching standard.
 
+## Mobility
+
+- Pick areas under **Mobility**, alone or alongside muscles. One area gives 5 moves, and the full body gives 10.
+- It draws on every stretch, mobility drill and balance drill in the list. Cardio and strength are left out.
+- Each routine covers every chosen area, puts moving drills before holds, avoids near-identical moves, and prefers ones you haven't had recently.
+- Videos play on the page when Instagram allows it. The list of reels that do is `PLAYS` in `src/mobility.ts`. To check a new reel, open its address with `embed/` on the end. If it shows a play button without “Watch on Instagram”, add its code to the list.
+
 ## Where to change things
 
 | File | What it holds |
@@ -41,6 +48,7 @@ The credits, targets and rep ranges are design choices informed by ACSM's 2026 g
 | `src/exercises.ts` | Exercises, muscle credits, rep ranges and form tips. **Have a trainer review this one.** |
 | `src/muscles.ts` | Muscles, groups and targets |
 | `src/engine.ts` | The workout picker |
+| `src/mobility.ts` | Mobility areas, routine picker and playable videos |
 | `src/main.ts`, `src/style.css` | The page |
 
 ## Exercises from Instagram

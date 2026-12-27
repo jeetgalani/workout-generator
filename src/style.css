@@ -8,6 +8,7 @@
   --yellow: #ffd400;
   --yellow-low: #a58900;
   --blue: #075985;
+  --move: #5cc3ee;
   font: 400 1rem/1.5 'Archivo Variable', system-ui, sans-serif;
   color: var(--ink);
   background: var(--floor);
@@ -42,8 +43,9 @@ figcaption { font-size: .875rem; color: var(--soft); }
 .body .m { fill: #000; stroke: #353535; stroke-width: 1.5; }
 .body .m.main { fill: var(--yellow); stroke: none; }
 .body .m.some { fill: var(--yellow-low); stroke: none; }
+.body .m.move { fill: var(--move); stroke: none; }
 .pickable .m { cursor: pointer; }
-@media (hover: hover) { .pickable .m:not(.main):hover { fill: #6b5900; } }
+@media (hover: hover) { .pickable .m:not(.main, .move):hover { fill: #6b5900; } }
 
 .hint { color: var(--soft); max-width: 40rem; }
 .groups { display: grid; margin-top: .75rem; }
@@ -51,6 +53,10 @@ fieldset { display: flex; flex-wrap: wrap; gap: .4rem; padding: .7rem 0 .9rem; b
 legend { float: left; width: 100%; padding: 0; font-weight: 700; }
 .chip { font-weight: 500; padding: .3rem .8rem; border-color: var(--line); }
 .chip[aria-pressed='true'] { background: var(--yellow); border-color: var(--ink); font-weight: 700; }
+
+.mobility { background: var(--panel); border: 0; padding: 1rem; margin-bottom: 1.25rem; }
+.mobility .hint { width: 100%; margin-bottom: .35rem; }
+.mobility .chip[aria-pressed='true'] { background: var(--move); }
 
 .bar { position: sticky; bottom: 0; z-index: 2; display: flex; align-items: center; gap: .5rem; margin: 0 -1rem; padding: .7rem 1rem calc(.7rem + env(safe-area-inset-bottom)); background: var(--floor); border-top: 1.5px solid var(--ink); }
 .bar p { flex: 1; min-width: 0; line-height: 1.25; font-weight: 600; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
@@ -96,7 +102,7 @@ em { font-style: normal; font-size: .8125rem; font-weight: 600; color: var(--sof
 .moves { margin-bottom: 1.25rem; }
 .block ~ .moves { margin-top: 2rem; }
 .moves .note { margin-top: .25rem; }
-.moves ul { list-style: none; display: grid; gap: .75rem 1.25rem; margin-top: .75rem; }
+.moves :is(ul, ol) { list-style: none; padding: 0; margin-bottom: 0; display: grid; gap: .75rem 1.25rem; margin-top: .75rem; }
 .moves li { display: grid; grid-template-columns: 5.5rem minmax(0, 1fr); gap: .9rem; }
 .moves .pic, .moves .pic button, .moves .pic a { width: 5.5rem; }
 .moves strong { line-height: 1.25; display: block; }
@@ -139,6 +145,9 @@ dialog::backdrop { background: rgb(0 0 0 / .65); }
 .body-text { padding: 1rem; }
 .body-text p { margin: .4rem 0 0; }
 #demo .primary { margin-top: 1rem; }
+.play { margin-top: .5rem; }
+.block ~ .mobility-list { margin-bottom: 2rem; }
+#video iframe { display: block; width: 100%; height: min(38rem, calc(100dvh - 15rem)); border: 0; background: var(--floor); }
 .options { list-style: none; }
 .options button { display: flex; align-items: center; gap: .75rem; width: 100%; text-align: left; border: 0; border-top: 1px solid var(--line); border-radius: 0; padding: .4rem 1rem; }
 .options button:focus-visible { outline-offset: -3px; }
@@ -160,7 +169,7 @@ footer p { max-width: 46rem; margin-bottom: .6rem; }
   .num::before { content: attr(data-label); display: block; font-size: .8125rem; font-weight: 500; color: var(--soft); }
   tbody tr:first-child { border-top: 0; }
 }
-@media (min-width: 640px) { .moves ul { grid-template-columns: 1fr 1fr; } .days { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 640px) { .moves :is(ul, ol) { grid-template-columns: 1fr 1fr; } .days { grid-template-columns: 1fr 1fr; } }
 @media (min-width: 960px) {
   #app { padding: 3rem 2rem 4rem; }
   .picker { grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: 3rem; margin-top: 2.5rem; }
